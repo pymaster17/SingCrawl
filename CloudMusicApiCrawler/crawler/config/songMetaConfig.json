@@ -1,0 +1,74 @@
+{
+    "// 智能去重": "开启后将自动识别翻唱并尝试替换为原曲ID，过滤无原曲信息的翻唱",
+    "smart_deduplication": true,
+    "// 并发控制": "",
+    "concurrency": {
+        "singer_workers": 3,
+        "song_workers": 5,
+        "request_delay_ms": 100,
+        "page_delay_ms": 50
+    },
+    "// 质量过滤": "根据热度(pop)或红心数(red_count)跳过质量较低的歌曲",
+    "quality_filter": {
+        "min_pop": 10,
+        "min_red_count": 100
+    },
+    "// 歌手数量过滤": "设置歌手数量限制，如设为1表示只保留单人歌曲，null表示不过滤",
+    "artist_count_filter": 1,
+    "// 统计间隔": "每处理多少首歌曲统计一次综合通过率，默认10000",
+    "stats_interval": 10000,
+    "// 逐字歌词过滤": "设为true表示只保留有逐字歌词(YRC)的歌曲",
+    "require_yrc": true,
+    "// API请求开关": "控制需要发出哪些请求",
+    "api_requests": {
+        "song_detail": true,
+        "song_red_count": true,
+        "lyric_new": true,
+        "song_wiki_summary": true,
+        "song_url_v1": false
+    },
+    "// 字段选择": "控制从各API响应中提取哪些字段",
+    "field_selection": {
+        "// song_detail字段": "",
+        "song_detail": {
+            "id": true,
+            "name": true,
+            "artist_id": true,
+            "artist_name": true,
+            "album_id": false,
+            "album_name": false,
+            "duration": true,
+            "popularity": true,
+            "mv_id": false,
+            "max_br_level": false,
+            "pl_level": true
+        },
+        "// song_url_v1字段": "",
+        "song_url_v1": {
+            "url": true,
+            "quality": true
+        },
+        "// song_red_count字段": "",
+        "song_red_count": {
+            "count": true
+        },
+        "// lyric_new字段": "",
+        "lyric_new": {
+            "lrc": true,
+            "yrc": true,
+            "tlyric": false
+        },
+        "// song_wiki_summary字段": "",
+        "song_wiki_summary": {
+            "style_tags": true,
+            "biz_tags": true,
+            "language": true,
+            "bpm": true
+        }
+    },
+    "// 输出配置": "",
+    "output": {
+        "format": "jsonl",
+        "compress": false
+    }
+}

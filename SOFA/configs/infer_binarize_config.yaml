@@ -1,0 +1,31 @@
+# ========== 推理数据Binarize配置 ==========
+# 用于批量推理的数据预处理
+
+# Mel谱配置（需要与训练配置一致）
+melspec_config:
+  n_mels: 128
+  sample_rate: 44100
+  win_length: 1024
+  hop_length: 512
+  n_fft: 2048
+  fmin: 40
+  fmax: 16000
+  clamp: 0.00001
+  scale_factor: 4
+
+# ========== 输入输出配置 ==========
+# SCP文件路径: 格式为 <audio_path>|<text>
+scp: cloudmusic.scp
+
+# 输出HDF5文件路径
+output: data/infer_data.h5py
+
+# ========== 处理配置 ==========
+# 最大音频长度（秒），超过此长度的音频将被跳过
+max_length: 45
+
+# 数据加载worker数量
+num_workers: 16
+
+# 批处理大小（用于并行加载音频）
+batch_size: 32

@@ -1,0 +1,1745 @@
+{
+  "summary": {
+    "totalSongs": 139851,
+    "songsWithStyleTags": 135164,
+    "songsWithBizTags": 110270,
+    "songsWithLanguage": 138570,
+    "uniqueStyleTagsCount": 310,
+    "uniqueBizTagsCount": 42,
+    "uniqueLanguagesCount": 80
+  },
+  "styleTags": [
+    {
+      "value": 1020,
+      "count": 50178
+    },
+    {
+      "value": 1000,
+      "count": 40829
+    },
+    {
+      "value": 1009,
+      "count": 14975
+    },
+    {
+      "value": 1126,
+      "count": 4025
+    },
+    {
+      "value": 1017,
+      "count": 2674
+    },
+    {
+      "value": 1085,
+      "count": 2554
+    },
+    {
+      "value": 1332,
+      "count": 2490
+    },
+    {
+      "value": 1031,
+      "count": 2313
+    },
+    {
+      "value": 1243,
+      "count": 2076
+    },
+    {
+      "value": 6097,
+      "count": 1986
+    },
+    {
+      "value": 1008,
+      "count": 1857
+    },
+    {
+      "value": 1001,
+      "count": 1451
+    },
+    {
+      "value": 1010,
+      "count": 1411
+    },
+    {
+      "value": 79088,
+      "count": 1375
+    },
+    {
+      "value": 1255,
+      "count": 1300
+    },
+    {
+      "value": 1158,
+      "count": 1075
+    },
+    {
+      "value": 1028,
+      "count": 1041
+    },
+    {
+      "value": 1003,
+      "count": 1009
+    },
+    {
+      "value": 10119,
+      "count": 985
+    },
+    {
+      "value": 1210,
+      "count": 961
+    },
+    {
+      "value": 15088,
+      "count": 946
+    },
+    {
+      "value": 1316,
+      "count": 794
+    },
+    {
+      "value": 206122,
+      "count": 755
+    },
+    {
+      "value": 1023,
+      "count": 719
+    },
+    {
+      "value": 1321,
+      "count": 675
+    },
+    {
+      "value": 1032,
+      "count": 648
+    },
+    {
+      "value": 1012,
+      "count": 564
+    },
+    {
+      "value": 1376,
+      "count": 563
+    },
+    {
+      "value": 1221,
+      "count": 551
+    },
+    {
+      "value": 1053,
+      "count": 526
+    },
+    {
+      "value": 1034,
+      "count": 504
+    },
+    {
+      "value": 1098,
+      "count": 493
+    },
+    {
+      "value": 1026,
+      "count": 471
+    },
+    {
+      "value": 1014,
+      "count": 447
+    },
+    {
+      "value": 1074,
+      "count": 429
+    },
+    {
+      "value": 1015,
+      "count": 397
+    },
+    {
+      "value": 1330,
+      "count": 304
+    },
+    {
+      "value": 1011,
+      "count": 299
+    },
+    {
+      "value": 1107,
+      "count": 299
+    },
+    {
+      "value": 1257,
+      "count": 290
+    },
+    {
+      "value": 1035,
+      "count": 271
+    },
+    {
+      "value": 1378,
+      "count": 242
+    },
+    {
+      "value": 1033,
+      "count": 232
+    },
+    {
+      "value": 4085,
+      "count": 217
+    },
+    {
+      "value": 1315,
+      "count": 200
+    },
+    {
+      "value": 1020680,
+      "count": 168
+    },
+    {
+      "value": 66091,
+      "count": 164
+    },
+    {
+      "value": 1252,
+      "count": 157
+    },
+    {
+      "value": 291120,
+      "count": 150
+    },
+    {
+      "value": 21080,
+      "count": 131
+    },
+    {
+      "value": 1244,
+      "count": 118
+    },
+    {
+      "value": 1006,
+      "count": 118
+    },
+    {
+      "value": 58090,
+      "count": 116
+    },
+    {
+      "value": 1040,
+      "count": 108
+    },
+    {
+      "value": 1118,
+      "count": 107
+    },
+    {
+      "value": 1241,
+      "count": 103
+    },
+    {
+      "value": 1091,
+      "count": 100
+    },
+    {
+      "value": 208120,
+      "count": 98
+    },
+    {
+      "value": 1167,
+      "count": 95
+    },
+    {
+      "value": 1069,
+      "count": 94
+    },
+    {
+      "value": 1042,
+      "count": 87
+    },
+    {
+      "value": 1242,
+      "count": 85
+    },
+    {
+      "value": 11153,
+      "count": 84
+    },
+    {
+      "value": 1153,
+      "count": 80
+    },
+    {
+      "value": 75081,
+      "count": 76
+    },
+    {
+      "value": 139120,
+      "count": 73
+    },
+    {
+      "value": 7092,
+      "count": 70
+    },
+    {
+      "value": 1147,
+      "count": 68
+    },
+    {
+      "value": 1103,
+      "count": 67
+    },
+    {
+      "value": 9186,
+      "count": 66
+    },
+    {
+      "value": 175121,
+      "count": 65
+    },
+    {
+      "value": 9191,
+      "count": 63
+    },
+    {
+      "value": 337129,
+      "count": 60
+    },
+    {
+      "value": 1263,
+      "count": 53
+    },
+    {
+      "value": 1295,
+      "count": 49
+    },
+    {
+      "value": 1029,
+      "count": 47
+    },
+    {
+      "value": 1025,
+      "count": 47
+    },
+    {
+      "value": 57080,
+      "count": 47
+    },
+    {
+      "value": 168122,
+      "count": 40
+    },
+    {
+      "value": 1301,
+      "count": 39
+    },
+    {
+      "value": 7080,
+      "count": 37
+    },
+    {
+      "value": 333124,
+      "count": 35
+    },
+    {
+      "value": 1075,
+      "count": 31
+    },
+    {
+      "value": 1039,
+      "count": 31
+    },
+    {
+      "value": 309120,
+      "count": 30
+    },
+    {
+      "value": 1317,
+      "count": 30
+    },
+    {
+      "value": 1220,
+      "count": 29
+    },
+    {
+      "value": 65097,
+      "count": 29
+    },
+    {
+      "value": 4098,
+      "count": 28
+    },
+    {
+      "value": 1390,
+      "count": 28
+    },
+    {
+      "value": 1280,
+      "count": 27
+    },
+    {
+      "value": 1320,
+      "count": 27
+    },
+    {
+      "value": 1022,
+      "count": 27
+    },
+    {
+      "value": 1113,
+      "count": 26
+    },
+    {
+      "value": 1180,
+      "count": 26
+    },
+    {
+      "value": 10144,
+      "count": 24
+    },
+    {
+      "value": 1077,
+      "count": 24
+    },
+    {
+      "value": 1232,
+      "count": 23
+    },
+    {
+      "value": 1333,
+      "count": 23
+    },
+    {
+      "value": 1002,
+      "count": 23
+    },
+    {
+      "value": 76088,
+      "count": 22
+    },
+    {
+      "value": 1058,
+      "count": 22
+    },
+    {
+      "value": 11185,
+      "count": 22
+    },
+    {
+      "value": 1057,
+      "count": 22
+    },
+    {
+      "value": 76096,
+      "count": 22
+    },
+    {
+      "value": 8112,
+      "count": 21
+    },
+    {
+      "value": 7083,
+      "count": 21
+    },
+    {
+      "value": 9211,
+      "count": 20
+    },
+    {
+      "value": 1038,
+      "count": 20
+    },
+    {
+      "value": 340120,
+      "count": 18
+    },
+    {
+      "value": 75082,
+      "count": 18
+    },
+    {
+      "value": 1352,
+      "count": 18
+    },
+    {
+      "value": 1041,
+      "count": 17
+    },
+    {
+      "value": 1043,
+      "count": 17
+    },
+    {
+      "value": 6084,
+      "count": 17
+    },
+    {
+      "value": 1294,
+      "count": 17
+    },
+    {
+      "value": 1106,
+      "count": 16
+    },
+    {
+      "value": 177120,
+      "count": 16
+    },
+    {
+      "value": 1047,
+      "count": 16
+    },
+    {
+      "value": 8114,
+      "count": 16
+    },
+    {
+      "value": 1394,
+      "count": 16
+    },
+    {
+      "value": 6086,
+      "count": 16
+    },
+    {
+      "value": 1109,
+      "count": 15
+    },
+    {
+      "value": 152124,
+      "count": 15
+    },
+    {
+      "value": 1030,
+      "count": 14
+    },
+    {
+      "value": 1007,
+      "count": 14
+    },
+    {
+      "value": 55084,
+      "count": 14
+    },
+    {
+      "value": 1037,
+      "count": 13
+    },
+    {
+      "value": 227120,
+      "count": 13
+    },
+    {
+      "value": 9108,
+      "count": 13
+    },
+    {
+      "value": 11186,
+      "count": 13
+    },
+    {
+      "value": 11202,
+      "count": 12
+    },
+    {
+      "value": 55081,
+      "count": 12
+    },
+    {
+      "value": 66092,
+      "count": 11
+    },
+    {
+      "value": 1189,
+      "count": 11
+    },
+    {
+      "value": 10123,
+      "count": 11
+    },
+    {
+      "value": 1351,
+      "count": 11
+    },
+    {
+      "value": 52080,
+      "count": 11
+    },
+    {
+      "value": 7085,
+      "count": 11
+    },
+    {
+      "value": 1177,
+      "count": 10
+    },
+    {
+      "value": 64097,
+      "count": 10
+    },
+    {
+      "value": 9199,
+      "count": 10
+    },
+    {
+      "value": 1021,
+      "count": 10
+    },
+    {
+      "value": 78088,
+      "count": 10
+    },
+    {
+      "value": 1170,
+      "count": 10
+    },
+    {
+      "value": 1202,
+      "count": 10
+    },
+    {
+      "value": 78090,
+      "count": 10
+    },
+    {
+      "value": 8138,
+      "count": 9
+    },
+    {
+      "value": 9138,
+      "count": 9
+    },
+    {
+      "value": 240120,
+      "count": 9
+    },
+    {
+      "value": 1338,
+      "count": 9
+    },
+    {
+      "value": 9130,
+      "count": 9
+    },
+    {
+      "value": 1122,
+      "count": 9
+    },
+    {
+      "value": 11179,
+      "count": 8
+    },
+    {
+      "value": 1070,
+      "count": 8
+    },
+    {
+      "value": 1246,
+      "count": 8
+    },
+    {
+      "value": 8176,
+      "count": 8
+    },
+    {
+      "value": 1498,
+      "count": 8
+    },
+    {
+      "value": 11189,
+      "count": 8
+    },
+    {
+      "value": 1504,
+      "count": 8
+    },
+    {
+      "value": 235126,
+      "count": 8
+    },
+    {
+      "value": 1023680,
+      "count": 7
+    },
+    {
+      "value": 1201,
+      "count": 7
+    },
+    {
+      "value": 215125,
+      "count": 7
+    },
+    {
+      "value": 7087,
+      "count": 7
+    },
+    {
+      "value": 336128,
+      "count": 6
+    },
+    {
+      "value": 10143,
+      "count": 6
+    },
+    {
+      "value": 146122,
+      "count": 6
+    },
+    {
+      "value": 7088,
+      "count": 6
+    },
+    {
+      "value": 1297,
+      "count": 6
+    },
+    {
+      "value": 1060,
+      "count": 5
+    },
+    {
+      "value": 1152,
+      "count": 5
+    },
+    {
+      "value": 9206,
+      "count": 5
+    },
+    {
+      "value": 1151,
+      "count": 5
+    },
+    {
+      "value": 1327,
+      "count": 5
+    },
+    {
+      "value": 1291,
+      "count": 5
+    },
+    {
+      "value": 1219,
+      "count": 5
+    },
+    {
+      "value": 1082,
+      "count": 5
+    },
+    {
+      "value": 7089,
+      "count": 5
+    },
+    {
+      "value": 1112,
+      "count": 5
+    },
+    {
+      "value": 1089,
+      "count": 4
+    },
+    {
+      "value": 1111,
+      "count": 4
+    },
+    {
+      "value": 9183,
+      "count": 4
+    },
+    {
+      "value": 1161,
+      "count": 4
+    },
+    {
+      "value": 1016680,
+      "count": 4
+    },
+    {
+      "value": 1340,
+      "count": 4
+    },
+    {
+      "value": 65101,
+      "count": 4
+    },
+    {
+      "value": 1083,
+      "count": 4
+    },
+    {
+      "value": 6096,
+      "count": 4
+    },
+    {
+      "value": 171122,
+      "count": 4
+    },
+    {
+      "value": 1304,
+      "count": 4
+    },
+    {
+      "value": 145120,
+      "count": 4
+    },
+    {
+      "value": 6100,
+      "count": 4
+    },
+    {
+      "value": 8209,
+      "count": 4
+    },
+    {
+      "value": 1399,
+      "count": 4
+    },
+    {
+      "value": 9185,
+      "count": 3
+    },
+    {
+      "value": 1331,
+      "count": 3
+    },
+    {
+      "value": 1337,
+      "count": 3
+    },
+    {
+      "value": 77097,
+      "count": 3
+    },
+    {
+      "value": 1344,
+      "count": 3
+    },
+    {
+      "value": 1227,
+      "count": 3
+    },
+    {
+      "value": 1114,
+      "count": 3
+    },
+    {
+      "value": 1319,
+      "count": 3
+    },
+    {
+      "value": 1249,
+      "count": 3
+    },
+    {
+      "value": 1166,
+      "count": 3
+    },
+    {
+      "value": 10130,
+      "count": 3
+    },
+    {
+      "value": 1090,
+      "count": 3
+    },
+    {
+      "value": 173121,
+      "count": 3
+    },
+    {
+      "value": 9229,
+      "count": 3
+    },
+    {
+      "value": 11161,
+      "count": 3
+    },
+    {
+      "value": 1173,
+      "count": 2
+    },
+    {
+      "value": 11171,
+      "count": 2
+    },
+    {
+      "value": 1385,
+      "count": 2
+    },
+    {
+      "value": 1052680,
+      "count": 2
+    },
+    {
+      "value": 11167,
+      "count": 2
+    },
+    {
+      "value": 1341,
+      "count": 2
+    },
+    {
+      "value": 1310,
+      "count": 2
+    },
+    {
+      "value": 10102,
+      "count": 2
+    },
+    {
+      "value": 1071,
+      "count": 2
+    },
+    {
+      "value": 225120,
+      "count": 2
+    },
+    {
+      "value": 11192,
+      "count": 2
+    },
+    {
+      "value": 1245,
+      "count": 2
+    },
+    {
+      "value": 78089,
+      "count": 2
+    },
+    {
+      "value": 1318,
+      "count": 2
+    },
+    {
+      "value": 1502,
+      "count": 2
+    },
+    {
+      "value": 1061,
+      "count": 2
+    },
+    {
+      "value": 11205,
+      "count": 2
+    },
+    {
+      "value": 1052,
+      "count": 2
+    },
+    {
+      "value": 231120,
+      "count": 2
+    },
+    {
+      "value": 1120,
+      "count": 2
+    },
+    {
+      "value": 1342,
+      "count": 2
+    },
+    {
+      "value": 1049680,
+      "count": 2
+    },
+    {
+      "value": 1046,
+      "count": 2
+    },
+    {
+      "value": 146121,
+      "count": 2
+    },
+    {
+      "value": 8194,
+      "count": 2
+    },
+    {
+      "value": 1065,
+      "count": 2
+    },
+    {
+      "value": 1105,
+      "count": 2
+    },
+    {
+      "value": 9222,
+      "count": 2
+    },
+    {
+      "value": 8204,
+      "count": 2
+    },
+    {
+      "value": 8205,
+      "count": 2
+    },
+    {
+      "value": 1054,
+      "count": 2
+    },
+    {
+      "value": 78101,
+      "count": 2
+    },
+    {
+      "value": 1015680,
+      "count": 1
+    },
+    {
+      "value": 1058682,
+      "count": 1
+    },
+    {
+      "value": 9187,
+      "count": 1
+    },
+    {
+      "value": 1164,
+      "count": 1
+    },
+    {
+      "value": 1027680,
+      "count": 1
+    },
+    {
+      "value": 5102,
+      "count": 1
+    },
+    {
+      "value": 1104,
+      "count": 1
+    },
+    {
+      "value": 10101,
+      "count": 1
+    },
+    {
+      "value": 1115,
+      "count": 1
+    },
+    {
+      "value": 11109,
+      "count": 1
+    },
+    {
+      "value": 1110,
+      "count": 1
+    },
+    {
+      "value": 1346,
+      "count": 1
+    },
+    {
+      "value": 231127,
+      "count": 1
+    },
+    {
+      "value": 9155,
+      "count": 1
+    },
+    {
+      "value": 10148,
+      "count": 1
+    },
+    {
+      "value": 79104,
+      "count": 1
+    },
+    {
+      "value": 8082,
+      "count": 1
+    },
+    {
+      "value": 1349,
+      "count": 1
+    },
+    {
+      "value": 224120,
+      "count": 1
+    },
+    {
+      "value": 9166,
+      "count": 1
+    },
+    {
+      "value": 10179,
+      "count": 1
+    },
+    {
+      "value": 1092,
+      "count": 1
+    },
+    {
+      "value": 1141,
+      "count": 1
+    },
+    {
+      "value": 1298,
+      "count": 1
+    },
+    {
+      "value": 8187,
+      "count": 1
+    },
+    {
+      "value": 78103,
+      "count": 1
+    },
+    {
+      "value": 76091,
+      "count": 1
+    },
+    {
+      "value": 1367,
+      "count": 1
+    },
+    {
+      "value": 1119,
+      "count": 1
+    },
+    {
+      "value": 1281,
+      "count": 1
+    },
+    {
+      "value": 8177,
+      "count": 1
+    },
+    {
+      "value": 9082,
+      "count": 1
+    },
+    {
+      "value": 9201,
+      "count": 1
+    },
+    {
+      "value": 5103,
+      "count": 1
+    },
+    {
+      "value": 1305,
+      "count": 1
+    },
+    {
+      "value": 1134,
+      "count": 1
+    },
+    {
+      "value": 10189,
+      "count": 1
+    },
+    {
+      "value": 159121,
+      "count": 1
+    },
+    {
+      "value": 5100,
+      "count": 1
+    },
+    {
+      "value": 10177,
+      "count": 1
+    },
+    {
+      "value": 8220,
+      "count": 1
+    },
+    {
+      "value": 167124,
+      "count": 1
+    },
+    {
+      "value": 1372,
+      "count": 1
+    },
+    {
+      "value": 1056,
+      "count": 1
+    },
+    {
+      "value": 1168,
+      "count": 1
+    },
+    {
+      "value": 226120,
+      "count": 1
+    },
+    {
+      "value": 7099,
+      "count": 1
+    },
+    {
+      "value": 10151,
+      "count": 1
+    },
+    {
+      "value": 9154,
+      "count": 1
+    },
+    {
+      "value": 1066681,
+      "count": 1
+    },
+    {
+      "value": 1013,
+      "count": 1
+    },
+    {
+      "value": 1129,
+      "count": 1
+    },
+    {
+      "value": 8146,
+      "count": 1
+    },
+    {
+      "value": 11190,
+      "count": 1
+    },
+    {
+      "value": 9159,
+      "count": 1
+    },
+    {
+      "value": 1063,
+      "count": 1
+    },
+    {
+      "value": 1097,
+      "count": 1
+    },
+    {
+      "value": 11133,
+      "count": 1
+    },
+    {
+      "value": 8171,
+      "count": 1
+    },
+    {
+      "value": 10197,
+      "count": 1
+    },
+    {
+      "value": 1391,
+      "count": 1
+    },
+    {
+      "value": 1499,
+      "count": 1
+    },
+    {
+      "value": 1059,
+      "count": 1
+    },
+    {
+      "value": 10182,
+      "count": 1
+    },
+    {
+      "value": 9126,
+      "count": 1
+    },
+    {
+      "value": 8103,
+      "count": 1
+    },
+    {
+      "value": 11114,
+      "count": 1
+    },
+    {
+      "value": 1163,
+      "count": 1
+    }
+  ],
+  "bizTags": [
+    {
+      "value": "悲伤",
+      "count": 41122
+    },
+    {
+      "value": "KTV",
+      "count": 26377
+    },
+    {
+      "value": "孤独",
+      "count": 18239
+    },
+    {
+      "value": "思念",
+      "count": 16982
+    },
+    {
+      "value": "活力",
+      "count": 16350
+    },
+    {
+      "value": "放松",
+      "count": 15761
+    },
+    {
+      "value": "治愈",
+      "count": 14886
+    },
+    {
+      "value": "苦情",
+      "count": 14240
+    },
+    {
+      "value": "平静",
+      "count": 12836
+    },
+    {
+      "value": "浪漫",
+      "count": 11640
+    },
+    {
+      "value": "欢快",
+      "count": 11123
+    },
+    {
+      "value": "自信",
+      "count": 8538
+    },
+    {
+      "value": "甜蜜",
+      "count": 5661
+    },
+    {
+      "value": "热血励志",
+      "count": 5565
+    },
+    {
+      "value": "抑郁",
+      "count": 4282
+    },
+    {
+      "value": "狂欢",
+      "count": 2528
+    },
+    {
+      "value": "酒吧",
+      "count": 2090
+    },
+    {
+      "value": "冥想",
+      "count": 1051
+    },
+    {
+      "value": "旅游",
+      "count": 475
+    },
+    {
+      "value": "夜店",
+      "count": 404
+    },
+    {
+      "value": "婚礼",
+      "count": 279
+    },
+    {
+      "value": "舞蹈",
+      "count": 257
+    },
+    {
+      "value": "家务",
+      "count": 244
+    },
+    {
+      "value": "有氧",
+      "count": 183
+    },
+    {
+      "value": "咖啡厅",
+      "count": 183
+    },
+    {
+      "value": "学习",
+      "count": 158
+    },
+    {
+      "value": "极限运动",
+      "count": 153
+    },
+    {
+      "value": "散步",
+      "count": 127
+    },
+    {
+      "value": "通勤",
+      "count": 125
+    },
+    {
+      "value": "广场舞",
+      "count": 108
+    },
+    {
+      "value": "校园",
+      "count": 60
+    },
+    {
+      "value": "举铁",
+      "count": 53
+    },
+    {
+      "value": "暴走",
+      "count": 49
+    },
+    {
+      "value": "驾车",
+      "count": 42
+    },
+    {
+      "value": "舞会",
+      "count": 33
+    },
+    {
+      "value": "助眠",
+      "count": 25
+    },
+    {
+      "value": "足球",
+      "count": 22
+    },
+    {
+      "value": "篮球",
+      "count": 17
+    },
+    {
+      "value": "复古感",
+      "count": 4
+    },
+    {
+      "value": "露营",
+      "count": 2
+    },
+    {
+      "value": "高级感",
+      "count": 1
+    },
+    {
+      "value": "未来感",
+      "count": 1
+    }
+  ],
+  "languages": [
+    {
+      "value": "国语",
+      "count": 66337
+    },
+    {
+      "value": "华语",
+      "count": 41006
+    },
+    {
+      "value": "粤语",
+      "count": 21142
+    },
+    {
+      "value": "英语",
+      "count": 4679
+    },
+    {
+      "value": "纯音乐",
+      "count": 2839
+    },
+    {
+      "value": "日语",
+      "count": 1433
+    },
+    {
+      "value": "闽南语",
+      "count": 464
+    },
+    {
+      "value": "国语、英语",
+      "count": 230
+    },
+    {
+      "value": "华语、英语",
+      "count": 38
+    },
+    {
+      "value": "粤语、英语",
+      "count": 36
+    },
+    {
+      "value": "法语",
+      "count": 32
+    },
+    {
+      "value": "维吾尔语",
+      "count": 29
+    },
+    {
+      "value": "藏语",
+      "count": 29
+    },
+    {
+      "value": "英语、国语",
+      "count": 26
+    },
+    {
+      "value": "日语、英语",
+      "count": 24
+    },
+    {
+      "value": "韩语、英语",
+      "count": 19
+    },
+    {
+      "value": "国语、粤语",
+      "count": 17
+    },
+    {
+      "value": "欧美",
+      "count": 17
+    },
+    {
+      "value": "国语、闽南语",
+      "count": 15
+    },
+    {
+      "value": "粤语、国语",
+      "count": 14
+    },
+    {
+      "value": "四川话",
+      "count": 13
+    },
+    {
+      "value": "蒙古语",
+      "count": 7
+    },
+    {
+      "value": "意大利语",
+      "count": 6
+    },
+    {
+      "value": "梵语",
+      "count": 6
+    },
+    {
+      "value": "国语、法语",
+      "count": 6
+    },
+    {
+      "value": "英语、粤语",
+      "count": 5
+    },
+    {
+      "value": "西班牙语",
+      "count": 5
+    },
+    {
+      "value": "德语",
+      "count": 5
+    },
+    {
+      "value": "国语、藏语",
+      "count": 4
+    },
+    {
+      "value": "乌兹别克语",
+      "count": 4
+    },
+    {
+      "value": "土耳其语",
+      "count": 4
+    },
+    {
+      "value": "英语、华语",
+      "count": 3
+    },
+    {
+      "value": "国语、日语",
+      "count": 3
+    },
+    {
+      "value": "国语、重庆话",
+      "count": 3
+    },
+    {
+      "value": "国语、四川话",
+      "count": 3
+    },
+    {
+      "value": "国语、韩语",
+      "count": 3
+    },
+    {
+      "value": "印尼语",
+      "count": 3
+    },
+    {
+      "value": "国语、梵语",
+      "count": 3
+    },
+    {
+      "value": "英语、日语",
+      "count": 3
+    },
+    {
+      "value": "国语、德语",
+      "count": 2
+    },
+    {
+      "value": "国语、上海话",
+      "count": 2
+    },
+    {
+      "value": "苏州话",
+      "count": 2
+    },
+    {
+      "value": "客家话",
+      "count": 2
+    },
+    {
+      "value": "彝语",
+      "count": 2
+    },
+    {
+      "value": "俄语",
+      "count": 2
+    },
+    {
+      "value": "粤语、闽南语",
+      "count": 2
+    },
+    {
+      "value": "日语、国语",
+      "count": 2
+    },
+    {
+      "value": "印地语",
+      "count": 2
+    },
+    {
+      "value": "哈萨克语",
+      "count": 2
+    },
+    {
+      "value": "葡萄牙语",
+      "count": 2
+    },
+    {
+      "value": "罗马尼亚语",
+      "count": 2
+    },
+    {
+      "value": "英语、韩语",
+      "count": 2
+    },
+    {
+      "value": "泰语",
+      "count": 2
+    },
+    {
+      "value": "国语、韩语、英语",
+      "count": 1
+    },
+    {
+      "value": "华语、日语",
+      "count": 1
+    },
+    {
+      "value": "国语、四川话、英语",
+      "count": 1
+    },
+    {
+      "value": "国语、上海话、英语",
+      "count": 1
+    },
+    {
+      "value": "粤语、国语、英语",
+      "count": 1
+    },
+    {
+      "value": "国语、意大利语",
+      "count": 1
+    },
+    {
+      "value": "国语、维吾尔语",
+      "count": 1
+    },
+    {
+      "value": "四川话、英语",
+      "count": 1
+    },
+    {
+      "value": "国语、东北话",
+      "count": 1
+    },
+    {
+      "value": "国语、苏州话",
+      "count": 1
+    },
+    {
+      "value": "粤语、日语",
+      "count": 1
+    },
+    {
+      "value": "国语、闽南语、粤语",
+      "count": 1
+    },
+    {
+      "value": "国语、日语、英语",
+      "count": 1
+    },
+    {
+      "value": "闽南语、英语",
+      "count": 1
+    },
+    {
+      "value": "韩语、国语",
+      "count": 1
+    },
+    {
+      "value": "日语、国语、英语",
+      "count": 1
+    },
+    {
+      "value": "马来语",
+      "count": 1
+    },
+    {
+      "value": "马其顿语",
+      "count": 1
+    },
+    {
+      "value": "国语、彝语",
+      "count": 1
+    },
+    {
+      "value": "阿拉伯语",
+      "count": 1
+    },
+    {
+      "value": "西班牙语、英语",
+      "count": 1
+    },
+    {
+      "value": "德语、英语",
+      "count": 1
+    },
+    {
+      "value": "日语、德语",
+      "count": 1
+    },
+    {
+      "value": "华语、彝语",
+      "count": 1
+    },
+    {
+      "value": "国语、陕西话",
+      "count": 1
+    },
+    {
+      "value": "越南语",
+      "count": 1
+    },
+    {
+      "value": "上海话",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+    "mode": "new",
+    "outputRoot": "/path/to/output/dataset",
+    "targetLevel": "exhigh",
+    "maxSongs": 50000,
+    "maxWorkers": 10,
+    "requestDelay": 100,
+    "downloadCookie": "<YOUR_NETEASE_COOKIE>",
+    "//downloadCookie": null,
+    "filters": {
+        "languages": [
+            "国语",
+            "华语"
+        ],
+        "excludeBizTags": [],
+        "styleTreePath": "./allowStyleTree.json"
+    }
+}

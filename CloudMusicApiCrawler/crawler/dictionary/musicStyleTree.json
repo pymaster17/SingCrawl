@@ -1,0 +1,4062 @@
+[
+    {
+        "id": 1000,
+        "name": "流行",
+        "enName": "Pop",
+        "level": 1,
+        "children": [
+            {
+                "id": 1020,
+                "name": "华语流行",
+                "enName": "C-Pop",
+                "level": 2
+            },
+            {
+                "id": 1009,
+                "name": "粤语流行",
+                "enName": "Cantopop",
+                "level": 2
+            },
+            {
+                "id": 1032,
+                "name": "欧美流行",
+                "enName": "Western Pop",
+                "level": 2
+            },
+            {
+                "id": 1180,
+                "name": "KPop",
+                "enName": "韩国流行",
+                "level": 2
+            },
+            {
+                "id": 1034,
+                "name": "日本流行",
+                "enName": "J-Pop",
+                "level": 2
+            },
+            {
+                "id": 6090,
+                "name": "俄语流行",
+                "enName": "Russian Pop",
+                "level": 2
+            },
+            {
+                "id": 1227,
+                "name": "泰国流行",
+                "enName": "T-Pop",
+                "level": 2
+            },
+            {
+                "id": 1023680,
+                "name": "Afrobeats",
+                "enName": "Afrobeats",
+                "level": 2
+            },
+            {
+                "id": 1321,
+                "name": "闽南语流行",
+                "enName": "Min Nan Pop",
+                "level": 2
+            },
+            {
+                "id": 1324,
+                "name": "西班牙流行",
+                "enName": "Spanish Pop",
+                "level": 2
+            },
+            {
+                "id": 1325,
+                "name": "德语流行",
+                "enName": "German Pop",
+                "level": 2
+            },
+            {
+                "id": 1084,
+                "name": "意大利流行",
+                "enName": "Italian Pop",
+                "level": 2
+            },
+            {
+                "id": 169120,
+                "name": "越南流行",
+                "enName": "Vietnam pop",
+                "level": 2
+            },
+            {
+                "id": 8173,
+                "name": "菲律宾流行",
+                "enName": "Pinoy Pop",
+                "level": 2
+            },
+            {
+                "id": 7080,
+                "name": "City Pop",
+                "enName": "City Pop",
+                "level": 2
+            },
+            {
+                "id": 1033,
+                "name": "流行舞曲",
+                "enName": "Dance-Pop",
+                "level": 2
+            },
+            {
+                "id": 1166,
+                "name": "非洲流行",
+                "enName": "Afro-Pop",
+                "level": 2
+            },
+            {
+                "id": 9229,
+                "name": "欧洲流行",
+                "enName": "Europop",
+                "level": 2
+            },
+            {
+                "id": 1168,
+                "name": "印度流行",
+                "enName": "Indian Pop",
+                "level": 2
+            },
+            {
+                "id": 9159,
+                "name": "印尼流行",
+                "enName": "Indo Pop",
+                "level": 2
+            },
+            {
+                "id": 309120,
+                "name": "生日流行",
+                "enName": "Birthday Pop",
+                "level": 2
+            },
+            {
+                "id": 1085,
+                "name": "成人当代音乐",
+                "enName": "Adult Contemporary",
+                "level": 2
+            },
+            {
+                "id": 55081,
+                "name": "氛围流行",
+                "enName": "Ambient Pop",
+                "level": 2
+            },
+            {
+                "id": 8176,
+                "name": "青少年流行",
+                "enName": "Teen Pop",
+                "level": 2
+            },
+            {
+                "id": 1122,
+                "name": "法国流行",
+                "enName": "French Pop",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1129,
+                        "name": "法国香颂",
+                        "enName": "Chanson",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 291120,
+                "name": "草原流行",
+                "enName": "prairie",
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 1017,
+        "name": "嘻哈说唱",
+        "enName": "Hip Hop/Rap",
+        "level": 1,
+        "children": [
+            {
+                "id": 1332,
+                "name": "中文说唱",
+                "enName": "Chinese Hip Hop",
+                "level": 2
+            },
+            {
+                "id": 1158,
+                "name": "流行说唱",
+                "enName": "Pop Rap",
+                "level": 2
+            },
+            {
+                "id": 9185,
+                "name": "Jersey Club",
+                "enName": "Jersey Club",
+                "level": 2
+            },
+            {
+                "id": 1061681,
+                "name": "Afro Trap",
+                "enName": "Afro Trap",
+                "level": 2
+            },
+            {
+                "id": 1330,
+                "name": "陷阱说唱",
+                "enName": "Trap Rap",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 340120,
+                        "name": "孟菲斯说唱",
+                        "enName": "Memphis Rap",
+                        "level": 3
+                    },
+                    {
+                        "id": 1027680,
+                        "name": "底特律说唱",
+                        "enName": "Detroit Trap",
+                        "level": 3
+                    },
+                    {
+                        "id": 1015680,
+                        "name": "Rage",
+                        "enName": "Rage",
+                        "level": 3
+                    },
+                    {
+                        "id": 1051680,
+                        "name": "Jerk",
+                        "enName": "Jerk",
+                        "level": 3
+                    },
+                    {
+                        "id": 1066681,
+                        "name": "Glo",
+                        "enName": "Glo",
+                        "level": 3
+                    },
+                    {
+                        "id": 1052680,
+                        "name": "Regalia",
+                        "enName": "Regalia",
+                        "level": 3
+                    },
+                    {
+                        "id": 1016680,
+                        "name": "Plugg",
+                        "enName": "Plugg",
+                        "level": 3
+                    },
+                    {
+                        "id": 231120,
+                        "name": "云雾说唱",
+                        "enName": "Cloud Rap",
+                        "level": 3
+                    },
+                    {
+                        "id": 1058682,
+                        "name": "巴吞鲁日说唱",
+                        "enName": "Baton Rouge Rap",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 168122,
+                "name": "钻头说唱",
+                "enName": "Drill",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 240120,
+                        "name": "英式钻头",
+                        "enName": "UK Drill",
+                        "level": 3
+                    },
+                    {
+                        "id": 1053684,
+                        "name": "Sexy Drill",
+                        "enName": "Sexy Drill",
+                        "level": 3
+                    },
+                    {
+                        "id": 1067680,
+                        "name": "费城钻头",
+                        "enName": "Philly Drill",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1013,
+                "name": "雷击顿",
+                "enName": "Reggaeton",
+                "level": 2
+            },
+            {
+                "id": 9191,
+                "name": "情绪说唱",
+                "enName": "Emo Rap",
+                "level": 2
+            },
+            {
+                "id": 66091,
+                "name": "旋律说唱",
+                "enName": "Melodic Rap",
+                "level": 2
+            },
+            {
+                "id": 9186,
+                "name": "意识说唱",
+                "enName": "Conscious Hip Hop",
+                "level": 2
+            },
+            {
+                "id": 1091,
+                "name": "硬核说唱",
+                "enName": "Hardcore Hip Hop",
+                "level": 2
+            },
+            {
+                "id": 175121,
+                "name": "快嘴说唱",
+                "enName": "Chopper",
+                "level": 2
+            },
+            {
+                "id": 9183,
+                "name": "地域说唱",
+                "enName": "Regional Hip-Hop/Rap",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1027,
+                        "name": "东岸说唱",
+                        "enName": "East Coast Hip Hop",
+                        "level": 3
+                    },
+                    {
+                        "id": 1086,
+                        "name": "西岸说唱",
+                        "enName": "West Coast Hip Hop",
+                        "level": 3
+                    },
+                    {
+                        "id": 1160,
+                        "name": "南方说唱",
+                        "enName": "Southern Hip Hop",
+                        "level": 3
+                    },
+                    {
+                        "id": 1328,
+                        "name": "中西部说唱",
+                        "enName": "Midwest Hip Hop",
+                        "level": 3
+                    },
+                    {
+                        "id": 10173,
+                        "name": "亚特兰大说唱",
+                        "enName": "Atlanta Hip Hop",
+                        "level": 3
+                    },
+                    {
+                        "id": 72080,
+                        "name": "英国说唱",
+                        "enName": "British Rap",
+                        "level": 3
+                    },
+                    {
+                        "id": 10177,
+                        "name": "韩语说唱",
+                        "enName": "K-Rap",
+                        "level": 3
+                    },
+                    {
+                        "id": 11186,
+                        "name": "日本说唱",
+                        "enName": "J-Rap",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 11109,
+                "name": "车库嘻哈",
+                "enName": "Grime",
+                "level": 2
+            },
+            {
+                "id": 1167,
+                "name": "爵士嘻哈",
+                "enName": "Jazz Hip Hop",
+                "level": 2
+            },
+            {
+                "id": 11185,
+                "name": "Boom Bap",
+                "enName": "Boom Bap",
+                "level": 2
+            },
+            {
+                "id": 1070,
+                "name": "匪帮说唱",
+                "enName": "Gangsta Rap",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 9187,
+                        "name": "匪帮放克",
+                        "enName": "G-Funk",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 9198,
+                "name": "根源说唱",
+                "enName": "The Root Of Hip Hop",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1327,
+                        "name": "旧学派说唱",
+                        "enName": "Old School Hip Hop",
+                        "level": 3
+                    },
+                    {
+                        "id": 169121,
+                        "name": "黄金时代嘻哈",
+                        "enName": "Golden Age Hip Hop",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 11179,
+                "name": "模糊说唱",
+                "enName": "Mumble Rap",
+                "level": 2
+            },
+            {
+                "id": 8192,
+                "name": "狂克说唱",
+                "enName": "Crunk",
+                "level": 2
+            },
+            {
+                "id": 8194,
+                "name": "乡村说唱",
+                "enName": "Country Rap",
+                "level": 2
+            },
+            {
+                "id": 1333,
+                "name": "另类嘻哈",
+                "enName": "Alternative Hip Hop",
+                "level": 2
+            },
+            {
+                "id": 10171,
+                "name": "工业说唱",
+                "enName": "Industrial Hip Hop",
+                "level": 2
+            },
+            {
+                "id": 1331,
+                "name": "实验说唱",
+                "enName": "Experimental Hip Hop",
+                "level": 2
+            },
+            {
+                "id": 66092,
+                "name": "喜剧说唱",
+                "enName": "Comedy Rap",
+                "level": 2
+            },
+            {
+                "id": 8112,
+                "name": "弛放嘻哈",
+                "enName": "ChillHop",
+                "level": 2
+            },
+            {
+                "id": 64097,
+                "name": "说唱伴奏",
+                "enName": "Hip Hop Beat",
+                "level": 2
+            },
+            {
+                "id": 8114,
+                "name": "低保真嘻哈",
+                "enName": "Lofi Hip Hop",
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 1015,
+        "name": "电子",
+        "enName": "Electronic",
+        "level": 1,
+        "children": [
+            {
+                "id": 1047,
+                "name": "浩室舞曲",
+                "enName": "House",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1338,
+                        "name": "深浩室舞曲",
+                        "enName": "Deep House",
+                        "level": 3
+                    },
+                    {
+                        "id": 1339,
+                        "name": "科技浩室舞曲",
+                        "enName": "Tech House",
+                        "level": 3
+                    },
+                    {
+                        "id": 1342,
+                        "name": "渐进浩室",
+                        "enName": "Progressive House",
+                        "level": 3
+                    },
+                    {
+                        "id": 235126,
+                        "name": "前卫浩室",
+                        "enName": "EDM Progressive House",
+                        "level": 3
+                    },
+                    {
+                        "id": 1340,
+                        "name": "电气浩室舞曲",
+                        "enName": "Electro House",
+                        "level": 3
+                    },
+                    {
+                        "id": 1218,
+                        "name": "炸房浩室",
+                        "enName": "Bigroom House",
+                        "level": 3
+                    },
+                    {
+                        "id": 8093,
+                        "name": "灵魂浩室",
+                        "enName": "Soulful House",
+                        "level": 3
+                    },
+                    {
+                        "id": 1344,
+                        "name": "未来浩室",
+                        "enName": "Future House",
+                        "level": 3
+                    },
+                    {
+                        "id": 5100,
+                        "name": "迪斯科浩室",
+                        "enName": "Disco House",
+                        "level": 3
+                    },
+                    {
+                        "id": 10080,
+                        "name": "放克浩室舞曲",
+                        "enName": "Funky House",
+                        "level": 3
+                    },
+                    {
+                        "id": 11080,
+                        "name": "车库浩室舞曲",
+                        "enName": "Garage House",
+                        "level": 3
+                    },
+                    {
+                        "id": 8086,
+                        "name": "硬浩室舞曲",
+                        "enName": "Hard House",
+                        "level": 3
+                    },
+                    {
+                        "id": 8094,
+                        "name": "部落浩室舞曲",
+                        "enName": "Tribal House",
+                        "level": 3
+                    },
+                    {
+                        "id": 5101,
+                        "name": "贝斯浩室舞曲",
+                        "enName": "Bass House",
+                        "level": 3
+                    },
+                    {
+                        "id": 8081,
+                        "name": "底特律浩室",
+                        "enName": "Detroit House",
+                        "level": 3
+                    },
+                    {
+                        "id": 9082,
+                        "name": "拉丁浩室舞曲",
+                        "enName": "Latin House",
+                        "level": 3
+                    },
+                    {
+                        "id": 4093,
+                        "name": "酸性浩室舞曲",
+                        "enName": "Acid House",
+                        "level": 3
+                    },
+                    {
+                        "id": 8084,
+                        "name": "法式浩室舞曲",
+                        "enName": "French House",
+                        "level": 3
+                    },
+                    {
+                        "id": 1498,
+                        "name": "热带浩室舞曲",
+                        "enName": "Tropical House",
+                        "level": 3
+                    },
+                    {
+                        "id": 1057681,
+                        "name": "钢琴浩室",
+                        "enName": "Piano House",
+                        "level": 3
+                    },
+                    {
+                        "id": 5099,
+                        "name": "芝加哥浩室舞曲",
+                        "enName": "Chicago House",
+                        "level": 3
+                    },
+                    {
+                        "id": 8089,
+                        "name": "爵士浩室舞曲",
+                        "enName": "Jazz House",
+                        "level": 3
+                    },
+                    {
+                        "id": 5103,
+                        "name": "街头浩室",
+                        "enName": "Ghetto House",
+                        "level": 3
+                    },
+                    {
+                        "id": 1341,
+                        "name": "墨尔本弹跳",
+                        "enName": "Melbourne Bounce",
+                        "level": 3
+                    },
+                    {
+                        "id": 5102,
+                        "name": "弛放浩室",
+                        "enName": "Chill House",
+                        "level": 3
+                    },
+                    {
+                        "id": 11089,
+                        "name": "女巫浩室舞曲",
+                        "enName": "Witch House",
+                        "level": 3
+                    },
+                    {
+                        "id": 5098,
+                        "name": "氛围浩室舞曲",
+                        "enName": "Ambient House",
+                        "level": 3
+                    },
+                    {
+                        "id": 8082,
+                        "name": "错综电气",
+                        "enName": "Complextro",
+                        "level": 3
+                    },
+                    {
+                        "id": 171122,
+                        "name": "未来弹跳",
+                        "enName": "Future Bounce",
+                        "level": 3
+                    },
+                    {
+                        "id": 173121,
+                        "name": "巴西贝斯",
+                        "enName": "Brazilian Bass",
+                        "level": 3
+                    },
+                    {
+                        "id": 232120,
+                        "name": "Amapiano",
+                        "enName": "Amapiano",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 226120,
+                "name": "Phonk",
+                "enName": "Phonk",
+                "level": 2
+            },
+            {
+                "id": 1046,
+                "name": "科技舞曲",
+                "enName": "Techno",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1053681,
+                        "name": "EDM科技舞曲",
+                        "enName": "EDM Techno",
+                        "level": 3
+                    },
+                    {
+                        "id": 1347,
+                        "name": "硬核科技舞曲",
+                        "enName": "Hard Techno",
+                        "level": 3
+                    },
+                    {
+                        "id": 231121,
+                        "name": "旋律科技舞曲",
+                        "enName": "Melodic Techno",
+                        "level": 3
+                    },
+                    {
+                        "id": 4100,
+                        "name": "科技迷雾",
+                        "enName": "Ambient techno",
+                        "level": 3
+                    },
+                    {
+                        "id": 1348,
+                        "name": "简约科技舞曲",
+                        "enName": "Minimal Techno",
+                        "level": 3
+                    },
+                    {
+                        "id": 11213,
+                        "name": "回响科技舞曲",
+                        "enName": "Dub Techno",
+                        "level": 3
+                    },
+                    {
+                        "id": 9093,
+                        "name": "底特律科技舞曲",
+                        "enName": "Detroit Techno",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1059,
+                "name": "Trance",
+                "enName": "Trance",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 8103,
+                        "name": "前卫迷幻舞曲",
+                        "enName": "Progressive Trance",
+                        "level": 3
+                    },
+                    {
+                        "id": 1349,
+                        "name": "迷幻出神",
+                        "enName": "Psychedelic Trance",
+                        "level": 3
+                    },
+                    {
+                        "id": 231127,
+                        "name": "EDM迷幻出神舞曲",
+                        "enName": "EDM Psy Trance",
+                        "level": 3
+                    },
+                    {
+                        "id": 11096,
+                        "name": "人声迷幻舞曲",
+                        "enName": "Vocal Trance",
+                        "level": 3
+                    },
+                    {
+                        "id": 8104,
+                        "name": "科技迷幻舞曲",
+                        "enName": "Tech Trance",
+                        "level": 3
+                    },
+                    {
+                        "id": 9098,
+                        "name": "硬性迷幻舞曲",
+                        "enName": "Hard Trance",
+                        "level": 3
+                    },
+                    {
+                        "id": 10206,
+                        "name": "前卫迷幻出神舞曲",
+                        "enName": "Progressive Psy trance",
+                        "level": 3
+                    },
+                    {
+                        "id": 9099,
+                        "name": "暗黑回转出神",
+                        "enName": "Dark Psytrance",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1108,
+                "name": "氛围音乐",
+                "enName": "Ambient",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 9102,
+                        "name": "黑暗氛围",
+                        "enName": "Dark Ambient",
+                        "level": 3
+                    },
+                    {
+                        "id": 11105,
+                        "name": "迷幻氛围",
+                        "enName": "Psybient",
+                        "level": 3
+                    },
+                    {
+                        "id": 9101,
+                        "name": "氛围回响",
+                        "enName": "Ambient Dub",
+                        "level": 3
+                    },
+                    {
+                        "id": 8106,
+                        "name": "太空音乐",
+                        "enName": "Space",
+                        "level": 3
+                    },
+                    {
+                        "id": 8107,
+                        "name": "Illbient",
+                        "enName": "Illbient",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1351,
+                "name": "缓拍",
+                "enName": "Downtempo",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1352,
+                        "name": "神游舞曲",
+                        "enName": "Trip Hop",
+                        "level": 3
+                    },
+                    {
+                        "id": 10095,
+                        "name": "入梦弛放",
+                        "enName": "Chillout Dreams",
+                        "level": 3
+                    },
+                    {
+                        "id": 8111,
+                        "name": "人声弛放音乐",
+                        "enName": "Vocal Chillout",
+                        "level": 3
+                    },
+                    {
+                        "id": 8113,
+                        "name": "宇宙梦幻",
+                        "enName": "Space Dreams",
+                        "level": 3
+                    },
+                    {
+                        "id": 9109,
+                        "name": "缓拍&沙发",
+                        "enName": "Downtempo Lounge",
+                        "level": 3
+                    },
+                    {
+                        "id": 10094,
+                        "name": "迷幻弛放",
+                        "enName": "PsyChill",
+                        "level": 3
+                    },
+                    {
+                        "id": 10096,
+                        "name": "氛围缓拍",
+                        "enName": "Atmospheric Breaks",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 9108,
+                "name": "Electronica",
+                "enName": "Electronica",
+                "level": 2
+            },
+            {
+                "id": 1072,
+                "name": "鼓打贝斯",
+                "enName": "Drum & Bass",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 11098,
+                        "name": "神经放克",
+                        "enName": "Neurofunk",
+                        "level": 3
+                    },
+                    {
+                        "id": 10093,
+                        "name": "流体鼓打贝斯",
+                        "enName": "Liquid DnB",
+                        "level": 3
+                    },
+                    {
+                        "id": 10089,
+                        "name": "Jump-Up",
+                        "enName": "Jump-Up",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1060,
+                "name": "回响贝斯",
+                "enName": "Dubstep",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 11210,
+                        "name": "Brostep",
+                        "enName": "brostep",
+                        "level": 3
+                    },
+                    {
+                        "id": 1053680,
+                        "name": "英伦回响贝斯",
+                        "enName": "UK Dubstep",
+                        "level": 3
+                    },
+                    {
+                        "id": 65101,
+                        "name": "旋律回响贝斯",
+                        "enName": "Melodic Dubstep",
+                        "level": 3
+                    },
+                    {
+                        "id": 172120,
+                        "name": "Riddim Dubstep",
+                        "enName": "Riddim Dubstep",
+                        "level": 3
+                    },
+                    {
+                        "id": 224120,
+                        "name": "色彩贝斯",
+                        "enName": "Color Bass",
+                        "level": 3
+                    },
+                    {
+                        "id": 10090,
+                        "name": "Drumstep",
+                        "enName": "Drumstep",
+                        "level": 3
+                    },
+                    {
+                        "id": 64100,
+                        "name": "Metalstep",
+                        "enName": "Metalstep",
+                        "level": 3
+                    },
+                    {
+                        "id": 67094,
+                        "name": "Deathstep",
+                        "enName": "Deathstep",
+                        "level": 3
+                    },
+                    {
+                        "id": 1499,
+                        "name": "弛放低音",
+                        "enName": "Chillstep",
+                        "level": 3
+                    },
+                    {
+                        "id": 62080,
+                        "name": "深度回响贝斯",
+                        "enName": "Deep Dubstep",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1153,
+                "name": "Disco",
+                "enName": "Disco",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1337,
+                        "name": "新迪斯科",
+                        "enName": "Nu Disco",
+                        "level": 3
+                    },
+                    {
+                        "id": 9106,
+                        "name": "伊泰洛迪斯科",
+                        "enName": "Italo Disco",
+                        "level": 3
+                    },
+                    {
+                        "id": 8109,
+                        "name": "太空迪斯科舞曲",
+                        "enName": "Space Disco",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1233,
+                "name": "硬核",
+                "enName": "Hardcore",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 10108,
+                        "name": "UK硬核",
+                        "enName": "UK Hardcore",
+                        "level": 3
+                    },
+                    {
+                        "id": 11114,
+                        "name": "快乐硬核",
+                        "enName": "Happy Hardcore",
+                        "level": 3
+                    },
+                    {
+                        "id": 8128,
+                        "name": "碎核",
+                        "enName": "Breakcore",
+                        "level": 3
+                    },
+                    {
+                        "id": 67090,
+                        "name": "法核",
+                        "enName": "Frenchcore",
+                        "level": 3
+                    },
+                    {
+                        "id": 10107,
+                        "name": "速核",
+                        "enName": "Speedcore",
+                        "level": 3
+                    },
+                    {
+                        "id": 9119,
+                        "name": "Doomcore",
+                        "enName": "Doomcore",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1114,
+                "name": "碎拍",
+                "enName": "Breakbeat",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1228,
+                        "name": "大节拍",
+                        "enName": "Big Beat",
+                        "level": 3
+                    },
+                    {
+                        "id": 9113,
+                        "name": "巴尔的摩舞曲",
+                        "enName": "Baltimore Club",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 8171,
+                "name": "游戏电子音乐",
+                "enName": "VGM",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 9156,
+                        "name": "芯片音乐",
+                        "enName": "Chiptune",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 11118,
+                "name": "工业音乐",
+                "enName": "Industrial Music",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 8133,
+                        "name": "电气工业",
+                        "enName": "Electro-Industrial",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 225120,
+                "name": "未来锐舞",
+                "enName": "Future Rave",
+                "level": 2
+            },
+            {
+                "id": 1350,
+                "name": "硬派音乐",
+                "enName": "Hardstyle",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 64098,
+                        "name": "生猛硬派",
+                        "enName": "Raw Hardstyle",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 9120,
+                "name": "丛林舞曲",
+                "enName": "Jungle",
+                "level": 2
+            },
+            {
+                "id": 1346,
+                "name": "英国车库舞曲",
+                "enName": "UK Garage",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 9110,
+                        "name": "未来车库舞曲",
+                        "enName": "Future Garage",
+                        "level": 3
+                    },
+                    {
+                        "id": 10100,
+                        "name": "英国放克舞曲",
+                        "enName": "UK Funky",
+                        "level": 3
+                    },
+                    {
+                        "id": 11097,
+                        "name": "贝斯声线",
+                        "enName": "Bassline",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 9154,
+                "name": "高能量舞曲",
+                "enName": "Hi-Nrg",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 10143,
+                        "name": "欧陆舞曲",
+                        "enName": "Eurodance",
+                        "level": 3
+                    },
+                    {
+                        "id": 9088,
+                        "name": "Hands Up",
+                        "enName": "Hands Up",
+                        "level": 3
+                    },
+                    {
+                        "id": 5097,
+                        "name": "经典欧洲舞曲",
+                        "enName": "Classic EuroDance",
+                        "level": 3
+                    },
+                    {
+                        "id": 9155,
+                        "name": "欧陆节拍",
+                        "enName": "Eurobeat",
+                        "level": 3
+                    },
+                    {
+                        "id": 8168,
+                        "name": "伊泰洛舞曲",
+                        "enName": "Italo Dance",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1244,
+                "name": "电子流行",
+                "enName": "Electropop",
+                "level": 2
+            },
+            {
+                "id": 1189,
+                "name": "陷阱舞曲",
+                "enName": "Electro Trap",
+                "level": 2
+            },
+            {
+                "id": 10101,
+                "name": "智能舞曲",
+                "enName": "IDM",
+                "level": 2
+            },
+            {
+                "id": 1232,
+                "name": "未来贝斯",
+                "enName": "Future Bass",
+                "level": 2
+            },
+            {
+                "id": 8100,
+                "name": "鹿特丹科技舞曲",
+                "enName": "Gabber",
+                "level": 2
+            },
+            {
+                "id": 10106,
+                "name": "Hardbass",
+                "enName": "Hardbass",
+                "level": 2
+            },
+            {
+                "id": 227120,
+                "name": "中速节奏",
+                "enName": "Midtempo",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1502,
+                        "name": "合成器流行",
+                        "enName": "Synth-pop",
+                        "level": 3
+                    },
+                    {
+                        "id": 10102,
+                        "name": "脉冲流行",
+                        "enName": "Glitch Hop",
+                        "level": 3
+                    },
+                    {
+                        "id": 11189,
+                        "name": "合成器浪潮",
+                        "enName": "Synthwave",
+                        "level": 3
+                    },
+                    {
+                        "id": 1345,
+                        "name": "蒸汽波",
+                        "enName": "Vaporwave",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 225121,
+                "name": "嘉年华",
+                "enName": "Carnival",
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 1028,
+        "name": "R&B",
+        "enName": "Rhythm and blues",
+        "level": 1,
+        "children": [
+            {
+                "id": 1053,
+                "name": "当代R&B",
+                "enName": "Contemporary R&B",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1220,
+                        "name": "都市流行",
+                        "enName": "Urban Pop",
+                        "level": 3
+                    },
+                    {
+                        "id": 1052,
+                        "name": "平静风暴",
+                        "enName": "Quiet Storm",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1279,
+                "name": "早期R&B",
+                "enName": "Classic R&B",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1119,
+                        "name": "嘟喔普",
+                        "enName": "Doo Wop",
+                        "level": 3
+                    },
+                    {
+                        "id": 1281,
+                        "name": "摩城音乐",
+                        "enName": "Motown",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1280,
+                "name": "另类R&B",
+                "enName": "Alternative R&B",
+                "level": 2
+            },
+            {
+                "id": 1103,
+                "name": "灵魂乐",
+                "enName": "Soul",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 8138,
+                        "name": "新灵魂乐",
+                        "enName": "Neo Soul",
+                        "level": 3
+                    },
+                    {
+                        "id": 11133,
+                        "name": "柔顺灵魂乐",
+                        "enName": "Smooth Soul",
+                        "level": 3
+                    },
+                    {
+                        "id": 8149,
+                        "name": "嘻哈灵魂乐",
+                        "enName": "Hip Hop Soul",
+                        "level": 3
+                    },
+                    {
+                        "id": 9138,
+                        "name": "流行灵魂乐",
+                        "enName": "Pop Soul",
+                        "level": 3
+                    },
+                    {
+                        "id": 6100,
+                        "name": "白人灵魂乐",
+                        "enName": "Blue-Eyed Soul",
+                        "level": 3
+                    },
+                    {
+                        "id": 9128,
+                        "name": "南方灵魂乐",
+                        "enName": "Southern Soul",
+                        "level": 3
+                    },
+                    {
+                        "id": 10130,
+                        "name": "迷幻灵魂乐",
+                        "enName": "Psychedelic Soul",
+                        "level": 3
+                    },
+                    {
+                        "id": 8148,
+                        "name": "拉丁灵魂乐",
+                        "enName": "Latin Soul",
+                        "level": 3
+                    },
+                    {
+                        "id": 8146,
+                        "name": "芝加哥灵魂乐",
+                        "enName": "Chicago Soul",
+                        "level": 3
+                    },
+                    {
+                        "id": 9139,
+                        "name": "费城灵魂乐",
+                        "enName": "Philadelphia Soul",
+                        "level": 3
+                    },
+                    {
+                        "id": 7098,
+                        "name": "北方灵魂乐",
+                        "enName": "Northern Soul",
+                        "level": 3
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 1008,
+        "name": "摇滚",
+        "enName": "Rock",
+        "level": 1,
+        "children": [
+            {
+                "id": 1098,
+                "name": "流行摇滚",
+                "enName": "Pop Rock",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1075,
+                        "name": "软摇滚",
+                        "enName": "Soft Rock",
+                        "level": 3
+                    },
+                    {
+                        "id": 9206,
+                        "name": "强力流行",
+                        "enName": "Power Pop‎",
+                        "level": 3
+                    },
+                    {
+                        "id": 9207,
+                        "name": "噪响流行",
+                        "enName": "Jangle Pop",
+                        "level": 3
+                    },
+                    {
+                        "id": 11193,
+                        "name": "英国节拍乐",
+                        "enName": "English Beat Music",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1040,
+                "name": "另类摇滚",
+                "enName": "Alternative Rock",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1177,
+                        "name": "垃圾摇滚",
+                        "enName": "Grunge",
+                        "level": 3
+                    },
+                    {
+                        "id": 1042,
+                        "name": "梦幻流行",
+                        "enName": "Dream Pop",
+                        "level": 3
+                    },
+                    {
+                        "id": 11191,
+                        "name": "学院摇滚",
+                        "enName": "College Rock",
+                        "level": 3
+                    },
+                    {
+                        "id": 1170,
+                        "name": "英伦摇滚",
+                        "enName": "Britpop",
+                        "level": 3
+                    },
+                    {
+                        "id": 9204,
+                        "name": "噪音摇滚",
+                        "enName": "Noise Rock",
+                        "level": 3
+                    },
+                    {
+                        "id": 8220,
+                        "name": "盯鞋摇滚",
+                        "enName": "Shoegaze",
+                        "level": 3
+                    },
+                    {
+                        "id": 10182,
+                        "name": "慢核",
+                        "enName": "Slowcore",
+                        "level": 3
+                    },
+                    {
+                        "id": 11190,
+                        "name": "室内流行",
+                        "enName": "Chamber Pop",
+                        "level": 3
+                    },
+                    {
+                        "id": 10180,
+                        "name": "后垃圾摇滚",
+                        "enName": "Post-grunge",
+                        "level": 3
+                    },
+                    {
+                        "id": 10181,
+                        "name": "悲核",
+                        "enName": "Sadcore",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1171,
+                "name": "器乐摇滚",
+                "enName": "Instrumental Rock",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1061,
+                        "name": "后摇",
+                        "enName": "Post-Rock",
+                        "level": 3
+                    },
+                    {
+                        "id": 1063,
+                        "name": "数学摇滚",
+                        "enName": "Math Rock",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1065,
+                "name": "前卫摇滚",
+                "enName": "Progressive Rock",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 10185,
+                        "name": "泡菜摇滚",
+                        "enName": "Krautrock",
+                        "level": 3
+                    },
+                    {
+                        "id": 8203,
+                        "name": "太空摇滚",
+                        "enName": "Space Rock",
+                        "level": 3
+                    },
+                    {
+                        "id": 8202,
+                        "name": "坎特伯里之声",
+                        "enName": "Canterbury Scene",
+                        "level": 3
+                    },
+                    {
+                        "id": 10186,
+                        "name": "反摇滚",
+                        "enName": "Rock In Opposition",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1058,
+                "name": "迷幻摇滚",
+                "enName": "Psychedelic Rock",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 8205,
+                        "name": "新迷幻",
+                        "enName": "Neo-Psychedelia",
+                        "level": 3
+                    },
+                    {
+                        "id": 8204,
+                        "name": "酸性摇滚",
+                        "enName": "Acid Rock",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1394,
+                "name": "实验摇滚",
+                "enName": "Experimental Rock",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 9203,
+                        "name": "艺术摇滚",
+                        "enName": "Art Rock",
+                        "level": 3
+                    },
+                    {
+                        "id": 8199,
+                        "name": "工业摇滚",
+                        "enName": "Industrial Rock",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 9199,
+                "name": "电子摇滚",
+                "enName": "Electronic Rock",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1104,
+                        "name": "合成器摇滚",
+                        "enName": "Synthesizer rock",
+                        "level": 3
+                    },
+                    {
+                        "id": 9201,
+                        "name": "电音撞击乐",
+                        "enName": "Electroclash",
+                        "level": 3
+                    },
+                    {
+                        "id": 11188,
+                        "name": "新狂欢",
+                        "enName": "New Rave",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1090,
+                "name": "华丽摇滚",
+                "enName": "Glam Rock",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1127,
+                        "name": "舞台摇滚",
+                        "enName": "Arena Rock",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 8209,
+                "name": "南方摇滚",
+                "enName": "Southern Rock",
+                "level": 2
+            },
+            {
+                "id": 1057,
+                "name": "硬摇滚",
+                "enName": "Hard Rock",
+                "level": 2
+            },
+            {
+                "id": 1074,
+                "name": "民谣摇滚",
+                "enName": "Folk Rock",
+                "level": 2
+            },
+            {
+                "id": 1106,
+                "name": "蓝调摇滚",
+                "enName": "Blues Rock",
+                "level": 2
+            },
+            {
+                "id": 1164,
+                "name": "车库摇滚",
+                "enName": "Garage Rock",
+                "level": 2
+            },
+            {
+                "id": 9227,
+                "name": "根源摇滚",
+                "enName": "Roots Rock",
+                "level": 2
+            },
+            {
+                "id": 1201,
+                "name": "经典摇滚",
+                "enName": "Classic Rock",
+                "level": 2
+            },
+            {
+                "id": 1236,
+                "name": "视觉摇滚",
+                "enName": "Visual Rock",
+                "level": 2
+            },
+            {
+                "id": 1163,
+                "name": "冲浪摇滚",
+                "enName": "Surf Rock",
+                "level": 2
+            },
+            {
+                "id": 11202,
+                "name": "说唱摇滚",
+                "enName": "Rap Rock",
+                "level": 2
+            },
+            {
+                "id": 7092,
+                "name": "日系摇滚",
+                "enName": "J-Rock",
+                "level": 2
+            },
+            {
+                "id": 4091,
+                "name": "韩系摇滚",
+                "enName": "K-Rock",
+                "level": 2
+            },
+            {
+                "id": 1118,
+                "name": "独立摇滚",
+                "enName": "Indie Rock",
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 1003,
+        "name": "民谣",
+        "enName": "Folk",
+        "level": 1,
+        "children": [
+            {
+                "id": 1107,
+                "name": "流行民谣",
+                "enName": "Folk Pop",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1390,
+                        "name": "城市民谣",
+                        "enName": "Urban Folk",
+                        "level": 3
+                    },
+                    {
+                        "id": 8215,
+                        "name": "校园民谣",
+                        "enName": "Campus Folk",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1120,
+                "name": "传统民谣",
+                "enName": "Traditional Folk",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 11203,
+                        "name": "凯尔特民谣",
+                        "enName": "Celtic Folk",
+                        "level": 3
+                    },
+                    {
+                        "id": 10205,
+                        "name": "德国民谣",
+                        "enName": "German Folk",
+                        "level": 3
+                    },
+                    {
+                        "id": 10197,
+                        "name": "爱尔兰民谣",
+                        "enName": "Irish Folk",
+                        "level": 3
+                    },
+                    {
+                        "id": 10199,
+                        "name": "瑞典民谣",
+                        "enName": "Swedish Folk",
+                        "level": 3
+                    },
+                    {
+                        "id": 10198,
+                        "name": "苏格兰民谣",
+                        "enName": "Scottish Folk",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 11205,
+                "name": "融合民谣",
+                "enName": "Fusion Folk",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 9219,
+                        "name": "新民谣",
+                        "enName": "Neofolk",
+                        "level": 3
+                    },
+                    {
+                        "id": 8216,
+                        "name": "迷幻民谣",
+                        "enName": "Psychedelic Folk",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1021,
+                "name": "当代民谣",
+                "enName": "Contemporary Folk",
+                "level": 2
+            },
+            {
+                "id": 1147,
+                "name": "独立民谣",
+                "enName": "Indie Folk",
+                "level": 2
+            },
+            {
+                "id": 15088,
+                "name": "华语民谣",
+                "enName": "Chinese Folk",
+                "level": 2
+            },
+            {
+                "id": 1391,
+                "name": "世界民谣",
+                "enName": "World Folk",
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 10119,
+        "name": "国风",
+        "enName": "Chinese Style",
+        "level": 1,
+        "children": [
+            {
+                "id": 1255,
+                "name": "古风",
+                "enName": "Gufeng",
+                "level": 2
+            },
+            {
+                "id": 206122,
+                "name": "国风流行",
+                "enName": "Chinese Style Pop",
+                "level": 2
+            },
+            {
+                "id": 208120,
+                "name": "国风嘻哈",
+                "enName": "Chinese Style Hiphop",
+                "level": 2
+            },
+            {
+                "id": 215125,
+                "name": "国风电子",
+                "enName": "Chinese Style Electronic",
+                "level": 2
+            },
+            {
+                "id": 333124,
+                "name": "国风摇滚",
+                "enName": "Chinese Style Rock",
+                "level": 2
+            },
+            {
+                "id": 1020680,
+                "name": "国风戏腔",
+                "enName": "Chinese Style Opera Tune",
+                "level": 2
+            },
+            {
+                "id": 336128,
+                "name": "国风纯音乐",
+                "enName": "Chinese Style Absolute Music",
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 1010,
+        "name": "原声带",
+        "enName": "OST",
+        "level": 1,
+        "children": [
+            {
+                "id": 6097,
+                "name": "综艺原声",
+                "enName": "Variety Shows",
+                "level": 2
+            },
+            {
+                "id": 1126,
+                "name": "电视剧原声",
+                "enName": "Television Music",
+                "level": 2
+            },
+            {
+                "id": 1031,
+                "name": "电影原声",
+                "enName": "Film OST",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 6096,
+                        "name": "电影配乐",
+                        "enName": "Original Score",
+                        "level": 3
+                    },
+                    {
+                        "id": 332128,
+                        "name": "宝莱坞电影原声",
+                        "enName": "Bollywood OST",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1065681,
+                "name": "Netflix",
+                "enName": "Netflix",
+                "level": 2
+            },
+            {
+                "id": 1376,
+                "name": "动画片原声",
+                "enName": "Cartoon OST",
+                "level": 2
+            },
+            {
+                "id": 337129,
+                "name": "Disney",
+                "enName": "Disney",
+                "level": 2
+            },
+            {
+                "id": 1378,
+                "name": "游戏原声",
+                "enName": "Games soundtrack",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 65097,
+                        "name": "手游原声",
+                        "enName": "Mobile Game OST",
+                        "level": 3
+                    },
+                    {
+                        "id": 142124,
+                        "name": "主机游戏配乐",
+                        "enName": "Video game soundtracks",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1069,
+                "name": "音乐剧",
+                "enName": "Musical Theatre",
+                "level": 2
+            },
+            {
+                "id": 52080,
+                "name": "配乐",
+                "enName": "underscore",
+                "level": 2
+            },
+            {
+                "id": 78088,
+                "name": "布袋戏原声",
+                "enName": "Glove puppetry",
+                "level": 2
+            },
+            {
+                "id": 1504,
+                "name": "史诗音乐",
+                "enName": "Epic Music",
+                "level": 2
+            },
+            {
+                "id": 76088,
+                "name": "纪录片原声",
+                "enName": "Documentary  OST",
+                "level": 2
+            },
+            {
+                "id": 139120,
+                "name": "广播剧原声",
+                "enName": "Radio Drama OST",
+                "level": 2
+            },
+            {
+                "id": 4098,
+                "name": "广告原声",
+                "enName": "Ad Music",
+                "level": 2
+            },
+            {
+                "id": 6099,
+                "name": "体育节目原声",
+                "enName": "Sports Program",
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 1026,
+        "name": "儿童",
+        "enName": "Children",
+        "level": 1,
+        "children": [
+            {
+                "id": 1221,
+                "name": "儿歌",
+                "enName": "Nursery Rhyme",
+                "level": 2
+            },
+            {
+                "id": 1246,
+                "name": "胎教音乐",
+                "enName": "Fetal Music",
+                "level": 2
+            },
+            {
+                "id": 177120,
+                "name": "儿童故事",
+                "enName": "Child Story",
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 79088,
+        "name": "慢摇DJ",
+        "enName": "Manyao DJ",
+        "level": 1,
+        "children": [
+            {
+                "id": 21080,
+                "name": "中文DJ",
+                "enName": "Chinese DJ",
+                "level": 2
+            },
+            {
+                "id": 1257,
+                "name": "喊麦",
+                "enName": "Hanmai",
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 1001,
+        "name": "中国传统特色",
+        "enName": "Chinese",
+        "level": 1,
+        "children": [
+            {
+                "id": 1039,
+                "name": "戏曲",
+                "enName": "Chinese Opera",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1241,
+                        "name": "京剧",
+                        "enName": "Peking Opera",
+                        "level": 3
+                    },
+                    {
+                        "id": 1295,
+                        "name": "越剧",
+                        "enName": "Shaoxing Opera",
+                        "level": 3
+                    },
+                    {
+                        "id": 79093,
+                        "name": "晋剧",
+                        "enName": "Jin Opera",
+                        "level": 3
+                    },
+                    {
+                        "id": 78091,
+                        "name": "秦腔",
+                        "enName": "Shanxi opera",
+                        "level": 3
+                    },
+                    {
+                        "id": 1297,
+                        "name": "豫剧",
+                        "enName": "Henan Opera",
+                        "level": 3
+                    },
+                    {
+                        "id": 1038,
+                        "name": "黄梅戏",
+                        "enName": "Huangmei Opera",
+                        "level": 3
+                    },
+                    {
+                        "id": 1294,
+                        "name": "昆曲",
+                        "enName": "Kunqu Opera",
+                        "level": 3
+                    },
+                    {
+                        "id": 1249,
+                        "name": "粤剧",
+                        "enName": "Cantonese Opera",
+                        "level": 3
+                    },
+                    {
+                        "id": 79094,
+                        "name": "花鼓戏",
+                        "enName": "Flower Drum Song",
+                        "level": 3
+                    },
+                    {
+                        "id": 77090,
+                        "name": "河北梆子",
+                        "enName": "Hebei Clapper",
+                        "level": 3
+                    },
+                    {
+                        "id": 1296,
+                        "name": "评剧",
+                        "enName": "Pingju Opera",
+                        "level": 3
+                    },
+                    {
+                        "id": 76094,
+                        "name": "沪剧",
+                        "enName": "Shanghai opera",
+                        "level": 3
+                    },
+                    {
+                        "id": 79092,
+                        "name": "川剧",
+                        "enName": "Sichuan opera",
+                        "level": 3
+                    },
+                    {
+                        "id": 78095,
+                        "name": "二人台",
+                        "enName": "Er-ren-tai opera",
+                        "level": 3
+                    },
+                    {
+                        "id": 78092,
+                        "name": "婺剧",
+                        "enName": "Wu opera",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1002,
+                "name": "民乐",
+                "enName": "Chinese Orchestra",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 77097,
+                        "name": "古琴",
+                        "enName": "Chinese zither",
+                        "level": 3
+                    },
+                    {
+                        "id": 79106,
+                        "name": "古筝",
+                        "enName": "Zheng",
+                        "level": 3
+                    },
+                    {
+                        "id": 76091,
+                        "name": "二胡",
+                        "enName": "ERhu",
+                        "level": 3
+                    },
+                    {
+                        "id": 76090,
+                        "name": "竹笛",
+                        "enName": "Bamboo Flute",
+                        "level": 3
+                    },
+                    {
+                        "id": 78101,
+                        "name": "琵琶",
+                        "enName": "pipa",
+                        "level": 3
+                    },
+                    {
+                        "id": 63080,
+                        "name": "马头琴",
+                        "enName": "Morin khuur",
+                        "level": 3
+                    },
+                    {
+                        "id": 78089,
+                        "name": "葫芦丝",
+                        "enName": "Cucurbit flute",
+                        "level": 3
+                    },
+                    {
+                        "id": 78102,
+                        "name": "洞箫",
+                        "enName": "Chinese Bamboo Flute",
+                        "level": 3
+                    },
+                    {
+                        "id": 79104,
+                        "name": "唢呐",
+                        "enName": "Suona ",
+                        "level": 3
+                    },
+                    {
+                        "id": 82080,
+                        "name": "扬琴",
+                        "enName": "dulcimer",
+                        "level": 3
+                    },
+                    {
+                        "id": 77099,
+                        "name": "潮州音乐",
+                        "enName": "Chaozhou Music",
+                        "level": 3
+                    },
+                    {
+                        "id": 79107,
+                        "name": "芦笙",
+                        "enName": " Lusheng ",
+                        "level": 3
+                    },
+                    {
+                        "id": 78100,
+                        "name": "江南丝竹",
+                        "enName": "Jiangnan Sizhu-Music",
+                        "level": 3
+                    },
+                    {
+                        "id": 77098,
+                        "name": "西安鼓乐",
+                        "enName": "Xi'an Drums Music",
+                        "level": 3
+                    },
+                    {
+                        "id": 79105,
+                        "name": "广东音乐",
+                        "enName": "Guangdong Music",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1023,
+                "name": "民族歌曲",
+                "enName": "Chinese Traditional Folk",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 10144,
+                        "name": "藏族民歌",
+                        "enName": "Tibetan Music",
+                        "level": 3
+                    },
+                    {
+                        "id": 55084,
+                        "name": "新疆特色",
+                        "enName": "Xinjiang Music",
+                        "level": 3
+                    },
+                    {
+                        "id": 9130,
+                        "name": "台湾原住民特色",
+                        "enName": "Taiwan Aboriginal",
+                        "level": 3
+                    },
+                    {
+                        "id": 57080,
+                        "name": "蒙古族民歌",
+                        "enName": "Mongolian Music",
+                        "level": 3
+                    },
+                    {
+                        "id": 79102,
+                        "name": "花儿",
+                        "enName": "Flowers",
+                        "level": 3
+                    },
+                    {
+                        "id": 78090,
+                        "name": "陕北民歌",
+                        "enName": "Northern Shaanxi folk songs",
+                        "level": 3
+                    },
+                    {
+                        "id": 76099,
+                        "name": "福建南音",
+                        "enName": "South Sound",
+                        "level": 3
+                    },
+                    {
+                        "id": 78098,
+                        "name": "蒙古族长调",
+                        "enName": "Mongolian long-tune",
+                        "level": 3
+                    },
+                    {
+                        "id": 78099,
+                        "name": "侗族大歌",
+                        "enName": "Dong Ka Lau",
+                        "level": 3
+                    },
+                    {
+                        "id": 78103,
+                        "name": "彝族民歌",
+                        "enName": "Yi  Folk songs",
+                        "level": 3
+                    },
+                    {
+                        "id": 146121,
+                        "name": "云南民歌",
+                        "enName": "Yunnan folk songs",
+                        "level": 3
+                    },
+                    {
+                        "id": 77095,
+                        "name": "蒙古族呼麦",
+                        "enName": "Hoomei",
+                        "level": 3
+                    },
+                    {
+                        "id": 76098,
+                        "name": "新疆维吾尔木卡姆",
+                        "enName": "Mukam",
+                        "level": 3
+                    },
+                    {
+                        "id": 77096,
+                        "name": "苗族民歌",
+                        "enName": "Miao Folk songs",
+                        "level": 3
+                    },
+                    {
+                        "id": 144121,
+                        "name": "青海民歌",
+                        "enName": "Qinghai folk songs",
+                        "level": 3
+                    },
+                    {
+                        "id": 145120,
+                        "name": "江苏民歌",
+                        "enName": "jiangsu Folk songs",
+                        "level": 3
+                    },
+                    {
+                        "id": 146122,
+                        "name": "贵州民歌",
+                        "enName": "Guizhou folk songs",
+                        "level": 3
+                    },
+                    {
+                        "id": 144122,
+                        "name": "安徽民歌",
+                        "enName": "Anhui folk songs",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 58090,
+                "name": "正能量",
+                "enName": "Positive Energy",
+                "level": 2
+            },
+            {
+                "id": 1243,
+                "name": "红色经典",
+                "enName": "Red Song",
+                "level": 2
+            },
+            {
+                "id": 1245,
+                "name": "曲艺",
+                "enName": "Chinese Quyi",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 76096,
+                        "name": "苏州评弹",
+                        "enName": "Suzhou Pingtan",
+                        "level": 3
+                    },
+                    {
+                        "id": 79099,
+                        "name": "京韵大鼓",
+                        "enName": "Jingyun Dagu",
+                        "level": 3
+                    },
+                    {
+                        "id": 77091,
+                        "name": "河南坠子",
+                        "enName": "Henan zhuizi",
+                        "level": 3
+                    },
+                    {
+                        "id": 145121,
+                        "name": "单弦",
+                        "enName": "Dan xian",
+                        "level": 3
+                    },
+                    {
+                        "id": 146123,
+                        "name": "西河大鼓",
+                        "enName": "Xihe Dagu",
+                        "level": 3
+                    },
+                    {
+                        "id": 144123,
+                        "name": "京东大鼓",
+                        "enName": "Jingdong Dagu",
+                        "level": 3
+                    },
+                    {
+                        "id": 77093,
+                        "name": "梅花大鼓",
+                        "enName": "Meihua Dagu",
+                        "level": 3
+                    },
+                    {
+                        "id": 144124,
+                        "name": "北京小曲",
+                        "enName": "Beijing xiao qu",
+                        "level": 3
+                    },
+                    {
+                        "id": 77092,
+                        "name": "东北二人转",
+                        "enName": "Er ren zhuan",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1210,
+                "name": "时代曲",
+                "enName": "Song of the times",
+                "level": 2
+            },
+            {
+                "id": 1242,
+                "name": "军旅歌曲",
+                "enName": "Military Songs",
+                "level": 2
+            },
+            {
+                "id": 75081,
+                "name": "中国艺术歌曲",
+                "enName": "Chinese art music",
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 1022,
+        "name": "古典",
+        "enName": "Classical",
+        "level": 1,
+        "children": [
+            {
+                "id": 1308,
+                "name": "文艺复兴时期",
+                "enName": "Renaissance",
+                "level": 2
+            },
+            {
+                "id": 1309,
+                "name": "巴洛克时期",
+                "enName": "Baroque",
+                "level": 2
+            },
+            {
+                "id": 1310,
+                "name": "古典主义时期",
+                "enName": "Classicism",
+                "level": 2
+            },
+            {
+                "id": 1311,
+                "name": "浪漫主义时期",
+                "enName": "Romantic",
+                "level": 2
+            },
+            {
+                "id": 1418,
+                "name": "二十世纪古典",
+                "enName": "20th Century",
+                "level": 2
+            },
+            {
+                "id": 1312,
+                "name": "印象主义音乐",
+                "enName": "Impressionist",
+                "level": 2
+            },
+            {
+                "id": 74088,
+                "name": "新古典主义音乐",
+                "enName": "neo-classical",
+                "level": 2
+            },
+            {
+                "id": 1128,
+                "name": "当代古典音乐",
+                "enName": "contemporary",
+                "level": 2
+            },
+            {
+                "id": 1151,
+                "name": "古典跨界",
+                "enName": "Classical Crossover",
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 1011,
+        "name": "爵士",
+        "enName": "Jazz",
+        "level": 1,
+        "children": [
+            {
+                "id": 1302,
+                "name": "早期爵士",
+                "enName": "Early Jazz",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1303,
+                        "name": "拉格泰姆",
+                        "enName": "Ragtime",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1089,
+                "name": "摇摆乐",
+                "enName": "Swing",
+                "level": 2
+            },
+            {
+                "id": 1048,
+                "name": "比波普",
+                "enName": "Bebop",
+                "level": 2
+            },
+            {
+                "id": 1055,
+                "name": "冷爵士",
+                "enName": "Cool Jazz",
+                "level": 2
+            },
+            {
+                "id": 11164,
+                "name": "硬波普",
+                "enName": "Hard Bop",
+                "level": 2
+            },
+            {
+                "id": 11166,
+                "name": "后波普",
+                "enName": "Post-Bop",
+                "level": 2
+            },
+            {
+                "id": 1076,
+                "name": "先锋爵士",
+                "enName": "Avant-Garde Jazz",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 9170,
+                        "name": "自由爵士",
+                        "enName": "Free Jazz",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1030,
+                "name": "融合爵士",
+                "enName": "Jazz Fusion",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 11167,
+                        "name": "灵魂爵士",
+                        "enName": "Soul Jazz",
+                        "level": 3
+                    },
+                    {
+                        "id": 11169,
+                        "name": "放克爵士",
+                        "enName": "Jazz-Funk",
+                        "level": 3
+                    },
+                    {
+                        "id": 1173,
+                        "name": "酸性爵士",
+                        "enName": "Acid Jazz",
+                        "level": 3
+                    },
+                    {
+                        "id": 8187,
+                        "name": "新兴爵士",
+                        "enName": "Nu Jazz",
+                        "level": 3
+                    },
+                    {
+                        "id": 1083,
+                        "name": "柔顺爵士",
+                        "enName": "Smooth Jazz",
+                        "level": 3
+                    },
+                    {
+                        "id": 1301,
+                        "name": "流行爵士",
+                        "enName": "Pop Jazz",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1082,
+                "name": "当代爵士",
+                "enName": "Contemporary Jazz",
+                "level": 2
+            },
+            {
+                "id": 1109,
+                "name": "人声爵士",
+                "enName": "Vocal Jazz",
+                "level": 2
+            },
+            {
+                "id": 1291,
+                "name": "拉丁爵士",
+                "enName": "Latin Jazz",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 10161,
+                        "name": "古巴爵士",
+                        "enName": "Afro-Cuban Jazz",
+                        "level": 3
+                    },
+                    {
+                        "id": 1113,
+                        "name": "巴萨诺瓦",
+                        "enName": "Bossa Nova",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 11171,
+                "name": "爵士蓝调",
+                "enName": "Jazz Blues",
+                "level": 2
+            },
+            {
+                "id": 9173,
+                "name": "调式爵士",
+                "enName": "Modal Jazz",
+                "level": 2
+            },
+            {
+                "id": 8185,
+                "name": "室内爵士",
+                "enName": "Chamber Jazz",
+                "level": 2
+            },
+            {
+                "id": 1111,
+                "name": "大乐队",
+                "enName": "Big Band",
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 1252,
+        "name": "二次元",
+        "enName": "ACG",
+        "level": 1,
+        "children": [
+            {
+                "id": 1320,
+                "name": "同人作品",
+                "enName": "Doujin",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 7089,
+                        "name": "東方Project",
+                        "enName": "TouHou Project",
+                        "level": 3
+                    },
+                    {
+                        "id": 1319,
+                        "name": "同人原创",
+                        "enName": "Original Works",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1025,
+                "name": "游戏音乐",
+                "enName": "Game Music",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 6084,
+                        "name": "游戏原声带",
+                        "enName": "Game Soundtrack",
+                        "level": 3
+                    },
+                    {
+                        "id": 7087,
+                        "name": "游戏主题曲",
+                        "enName": "Game Theme Song",
+                        "level": 3
+                    },
+                    {
+                        "id": 7088,
+                        "name": "游戏角色歌",
+                        "enName": "Game Character Song",
+                        "level": 3
+                    },
+                    {
+                        "id": 1049680,
+                        "name": "节奏游戏音乐",
+                        "enName": "Rhythm Game Music",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1315,
+                "name": "动漫原声",
+                "enName": "Anisong",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 4085,
+                        "name": "动漫主题曲",
+                        "enName": "Anime Theme Song",
+                        "level": 3
+                    },
+                    {
+                        "id": 7085,
+                        "name": "动漫角色歌",
+                        "enName": "Anime Character Song",
+                        "level": 3
+                    },
+                    {
+                        "id": 5083,
+                        "name": "动漫印象歌",
+                        "enName": "Anime Imagie Song",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 7083,
+                "name": "特摄剧",
+                "enName": "Tokusatsu",
+                "level": 2
+            },
+            {
+                "id": 1316,
+                "name": "歌声合成",
+                "enName": "Voice Synthesizer",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 6086,
+                        "name": "VOCALOID",
+                        "enName": "VOCALOID",
+                        "level": 3
+                    },
+                    {
+                        "id": 5084,
+                        "name": "UTAU",
+                        "enName": "UTAU",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1318,
+                "name": "广播剧/音声",
+                "enName": "Drama/Voice",
+                "level": 2
+            },
+            {
+                "id": 1317,
+                "name": "唱见",
+                "enName": "Utattemita",
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 1006,
+        "name": "轻音乐",
+        "enName": "Easy Listening",
+        "level": 1,
+        "children": [
+            {
+                "id": 9135,
+                "name": "背景音乐",
+                "enName": "Background Music",
+                "level": 2
+            },
+            {
+                "id": 1298,
+                "name": "流行轻音乐",
+                "enName": "Pop Easy Listening",
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 1263,
+        "name": "世界乐器体裁",
+        "enName": "World Instruments",
+        "level": 1,
+        "children": [
+            {
+                "id": 1384,
+                "name": "键盘乐器",
+                "enName": "Keyboards",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1385,
+                        "name": "钢琴",
+                        "enName": "Classical Piano",
+                        "level": 3
+                    },
+                    {
+                        "id": 1419,
+                        "name": "风琴",
+                        "enName": "Organ",
+                        "level": 3
+                    },
+                    {
+                        "id": 1420,
+                        "name": "早期键盘乐器",
+                        "enName": "Early Keyboard Instruments",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1382,
+                "name": "弦乐",
+                "enName": "String",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1421,
+                        "name": "小提琴",
+                        "enName": "Violin",
+                        "level": 3
+                    },
+                    {
+                        "id": 1423,
+                        "name": "大提琴",
+                        "enName": "Cello",
+                        "level": 3
+                    },
+                    {
+                        "id": 1422,
+                        "name": "中提琴",
+                        "enName": "Viola",
+                        "level": 3
+                    },
+                    {
+                        "id": 1426,
+                        "name": "竖琴",
+                        "enName": "Harp",
+                        "level": 3
+                    },
+                    {
+                        "id": 1425,
+                        "name": "低音提琴",
+                        "enName": "Double Bass",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1100,
+                "name": "管弦乐",
+                "enName": "Orchestral",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1110,
+                        "name": "交响乐",
+                        "enName": "Symphony",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1096,
+                "name": "室内乐",
+                "enName": "Chamber Music",
+                "level": 2
+            },
+            {
+                "id": 11150,
+                "name": "西方乐器",
+                "enName": "Western Instruments",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1424,
+                        "name": "吉他",
+                        "enName": "Guitar",
+                        "level": 3
+                    },
+                    {
+                        "id": 1427,
+                        "name": "鲁特琴",
+                        "enName": "Lute",
+                        "level": 3
+                    },
+                    {
+                        "id": 1428,
+                        "name": "低音维奥尔琴",
+                        "enName": "Viola da Gamba",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1152,
+                "name": "歌剧",
+                "enName": "Opera",
+                "level": 2
+            },
+            {
+                "id": 1121,
+                "name": "协奏曲",
+                "enName": "Concerto",
+                "level": 2
+            },
+            {
+                "id": 1209,
+                "name": "乐器独奏",
+                "enName": "Solo Instrumental",
+                "level": 2
+            },
+            {
+                "id": 1380,
+                "name": "木管乐",
+                "enName": "Woodwind",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1430,
+                        "name": "长笛",
+                        "enName": "Flute",
+                        "level": 3
+                    },
+                    {
+                        "id": 1433,
+                        "name": "黑管",
+                        "enName": "Clarinet",
+                        "level": 3
+                    },
+                    {
+                        "id": 1431,
+                        "name": "双簧管",
+                        "enName": "Oboe",
+                        "level": 3
+                    },
+                    {
+                        "id": 1432,
+                        "name": "直笛",
+                        "enName": "Recorder",
+                        "level": 3
+                    },
+                    {
+                        "id": 1434,
+                        "name": "巴松管",
+                        "enName": "Bassoon",
+                        "level": 3
+                    },
+                    {
+                        "id": 1429,
+                        "name": "萨克斯",
+                        "enName": "Saxophone",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1381,
+                "name": "铜管乐",
+                "enName": "Brass",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1435,
+                        "name": "小号",
+                        "enName": "Trumpet",
+                        "level": 3
+                    },
+                    {
+                        "id": 1436,
+                        "name": "圆号",
+                        "enName": "Horn",
+                        "level": 3
+                    },
+                    {
+                        "id": 1437,
+                        "name": "长号",
+                        "enName": "Trombone",
+                        "level": 3
+                    },
+                    {
+                        "id": 1438,
+                        "name": "大号",
+                        "enName": "Tuba",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1383,
+                "name": "打击乐器",
+                "enName": "Percussions",
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 1077,
+        "name": "乡村",
+        "enName": "Country",
+        "level": 1,
+        "children": [
+            {
+                "id": 1306,
+                "name": "传统乡村乐",
+                "enName": "Traditional Country Music",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1305,
+                        "name": "乡村民谣",
+                        "enName": "Country Folk",
+                        "level": 3
+                    },
+                    {
+                        "id": 10116,
+                        "name": "西部摇摆",
+                        "enName": "Western Swing",
+                        "level": 3
+                    },
+                    {
+                        "id": 10115,
+                        "name": "前卫乡村",
+                        "enName": "Progressive Country",
+                        "level": 3
+                    },
+                    {
+                        "id": 9126,
+                        "name": "纳什维尔之声",
+                        "enName": "Nashville Sound",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1112,
+                "name": "当代乡村乐",
+                "enName": "Contemporary Country",
+                "level": 2
+            },
+            {
+                "id": 1105,
+                "name": "美式乡村",
+                "enName": "Americana",
+                "level": 2
+            },
+            {
+                "id": 1125,
+                "name": "蓝草",
+                "enName": "Bluegrass",
+                "level": 2
+            },
+            {
+                "id": 10123,
+                "name": "乡村流行",
+                "enName": "Country Pop",
+                "level": 2
+            },
+            {
+                "id": 1304,
+                "name": "乡村摇滚",
+                "enName": "Country Rock",
+                "level": 2
+            },
+            {
+                "id": 8142,
+                "name": "洛卡比里",
+                "enName": "Rockabilly",
+                "level": 2
+            },
+            {
+                "id": 1078,
+                "name": "另类乡村",
+                "enName": "Alternative Country",
+                "level": 2
+            },
+            {
+                "id": 8139,
+                "name": "叛道乡村",
+                "enName": "Outlaw Country",
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 1007,
+        "name": "新世纪",
+        "enName": "New Age",
+        "level": 1,
+        "children": [
+            {
+                "id": 10148,
+                "name": "冥想音乐",
+                "enName": "Meditation",
+                "level": 2
+            },
+            {
+                "id": 1117,
+                "name": "自然新世纪",
+                "enName": "Nature New Age",
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 152124,
+        "name": "朋克",
+        "enName": "Punk",
+        "level": 1,
+        "children": [
+            {
+                "id": 11192,
+                "name": "后朋克",
+                "enName": "Post-Punk",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1066,
+                        "name": "暗潮",
+                        "enName": "Dark Wave",
+                        "level": 3
+                    },
+                    {
+                        "id": 10179,
+                        "name": "仙音",
+                        "enName": "Ethereal Wave",
+                        "level": 3
+                    },
+                    {
+                        "id": 1231,
+                        "name": "哥特摇滚",
+                        "enName": "Goth Rock",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 11197,
+                "name": "硬核朋克",
+                "enName": "Hardcore Punk",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 11195,
+                        "name": "D拍",
+                        "enName": "D-Beat",
+                        "level": 3
+                    },
+                    {
+                        "id": 8207,
+                        "name": "地壳朋克",
+                        "enName": "Crust Punk",
+                        "level": 3
+                    },
+                    {
+                        "id": 9213,
+                        "name": "滑板朋克",
+                        "enName": "Skate Punk",
+                        "level": 3
+                    },
+                    {
+                        "id": 11198,
+                        "name": "激流核",
+                        "enName": "Thrashcore",
+                        "level": 3
+                    },
+                    {
+                        "id": 9210,
+                        "name": "后硬核",
+                        "enName": "Post-Hardcore",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 8198,
+                "name": "电子朋克",
+                "enName": "Electropunk",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 159121,
+                        "name": "合成器朋克",
+                        "enName": "Synth Punk",
+                        "level": 3
+                    },
+                    {
+                        "id": 160122,
+                        "name": "舞曲朋克",
+                        "enName": "Dance Punk",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 10191,
+                "name": "情绪硬核",
+                "enName": "Emo",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 10190,
+                        "name": "Screamo",
+                        "enName": "Screamo",
+                        "level": 3
+                    },
+                    {
+                        "id": 167124,
+                        "name": "Midwest Emo",
+                        "enName": "Midwest Emo",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 9211,
+                "name": "流行朋克",
+                "enName": "Pop Punk",
+                "level": 2
+            },
+            {
+                "id": 1115,
+                "name": "新浪潮",
+                "enName": "New Wave",
+                "level": 2
+            },
+            {
+                "id": 11200,
+                "name": "精神摇滚",
+                "enName": "Psychobilly",
+                "level": 2
+            },
+            {
+                "id": 10188,
+                "name": "死亡摇滚",
+                "enName": "Deathrock",
+                "level": 2
+            },
+            {
+                "id": 160121,
+                "name": "前朋克",
+                "enName": "Proto-Punk",
+                "level": 2
+            },
+            {
+                "id": 10189,
+                "name": "车库朋克",
+                "enName": "Garage Punk",
+                "level": 2
+            },
+            {
+                "id": 9212,
+                "name": "暴女朋克运动",
+                "enName": "Riot Grrrl",
+                "level": 2
+            },
+            {
+                "id": 10187,
+                "name": "牛仔朋克",
+                "enName": "Cowpunk",
+                "level": 2
+            },
+            {
+                "id": 10195,
+                "name": "日系朋克",
+                "enName": "J-Punk",
+                "level": 2
+            },
+            {
+                "id": 159122,
+                "name": "后朋克复兴",
+                "enName": "Punk Rock Revival",
+                "level": 2
+            },
+            {
+                "id": 10194,
+                "name": "街头朋克",
+                "enName": "Street Punk",
+                "level": 2
+            },
+            {
+                "id": 159123,
+                "name": "无浪潮",
+                "enName": "No Wave",
+                "level": 2
+            },
+            {
+                "id": 11187,
+                "name": "冷潮",
+                "enName": "Coldwave",
+                "level": 2
+            },
+            {
+                "id": 11196,
+                "name": "艺术朋克",
+                "enName": "Art Punk",
+                "level": 2
+            },
+            {
+                "id": 8208,
+                "name": "斯卡朋克",
+                "enName": "Ska Punk",
+                "level": 2
+            },
+            {
+                "id": 10192,
+                "name": "恐怖朋克",
+                "enName": "Horror Punk",
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 1041,
+        "name": "金属",
+        "enName": "Metal",
+        "level": 1,
+        "children": [
+            {
+                "id": 1056,
+                "name": "传统金属",
+                "enName": "Traditional Metal",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 11154,
+                        "name": "重金属",
+                        "enName": "Heavy Metal",
+                        "level": 3
+                    },
+                    {
+                        "id": 8177,
+                        "name": "华丽金属",
+                        "enName": "Glam Metal",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1165,
+                "name": "极端金属",
+                "enName": "Extreme Metal",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1396,
+                        "name": "死亡金属",
+                        "enName": "Death Metal",
+                        "level": 3
+                    },
+                    {
+                        "id": 1397,
+                        "name": "黑金属",
+                        "enName": "Black Metal",
+                        "level": 3
+                    },
+                    {
+                        "id": 11158,
+                        "name": "死核",
+                        "enName": "Deathcore",
+                        "level": 3
+                    },
+                    {
+                        "id": 10156,
+                        "name": "旋律死亡金属",
+                        "enName": "Melodic Death Metal",
+                        "level": 3
+                    },
+                    {
+                        "id": 9164,
+                        "name": "Blackgaze",
+                        "enName": "Blackgaze",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1162,
+                "name": "另类金属",
+                "enName": "Alternative Metal",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1503,
+                        "name": "工业金属",
+                        "enName": "Industrial Metal",
+                        "level": 3
+                    },
+                    {
+                        "id": 1399,
+                        "name": "新金属",
+                        "enName": "Nu Metal",
+                        "level": 3
+                    },
+                    {
+                        "id": 10151,
+                        "name": "饶舌金属",
+                        "enName": "Rap Metal",
+                        "level": 3
+                    },
+                    {
+                        "id": 11155,
+                        "name": "放克金属",
+                        "enName": "Funk Metal",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1095,
+                "name": "硬核金属",
+                "enName": "Hardcore Metal",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 11157,
+                        "name": "金属核",
+                        "enName": "Metalcore",
+                        "level": 3
+                    },
+                    {
+                        "id": 11156,
+                        "name": "速度金属",
+                        "enName": "Speed Metal",
+                        "level": 3
+                    },
+                    {
+                        "id": 1395,
+                        "name": "激流金属",
+                        "enName": "Thrash Metal",
+                        "level": 3
+                    },
+                    {
+                        "id": 8179,
+                        "name": "律动金属",
+                        "enName": "Groove Metal",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1141,
+                "name": "前卫金属",
+                "enName": "Progressive Metal",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 11161,
+                        "name": "交响金属",
+                        "enName": "Symphonic Metal",
+                        "level": 3
+                    },
+                    {
+                        "id": 8182,
+                        "name": "新古典金属",
+                        "enName": "Neoclassical Metal",
+                        "level": 3
+                    },
+                    {
+                        "id": 9169,
+                        "name": "结构金属",
+                        "enName": "Djent",
+                        "level": 3
+                    },
+                    {
+                        "id": 11162,
+                        "name": "先锋金属",
+                        "enName": "Avant-Garde Metal",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 9168,
+                "name": "厄运金属",
+                "enName": "Doom Metal",
+                "level": 2
+            },
+            {
+                "id": 1131,
+                "name": "力量金属",
+                "enName": "Power Metal",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 11159,
+                        "name": "可爱金属",
+                        "enName": "Kawaii Metal",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 9166,
+                "name": "民谣金属",
+                "enName": "Folk Metal",
+                "level": 2
+            },
+            {
+                "id": 1398,
+                "name": "哥特金属",
+                "enName": "Gothic Metal",
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 1037,
+        "name": "蓝调",
+        "enName": "Blues",
+        "level": 1,
+        "children": [
+            {
+                "id": 10137,
+                "name": "融合蓝调",
+                "enName": "Fusion Blues",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 11139,
+                        "name": "原声蓝调",
+                        "enName": "Acoustic Blues",
+                        "level": 3
+                    },
+                    {
+                        "id": 1300,
+                        "name": "古典蓝调",
+                        "enName": "Classic Blues",
+                        "level": 3
+                    },
+                    {
+                        "id": 9147,
+                        "name": "灵魂蓝调",
+                        "enName": "Soul Blues",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 9141,
+                "name": "地域蓝调",
+                "enName": "Regional Blues",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1099,
+                        "name": "芝加哥蓝调",
+                        "enName": "Chicago Blues",
+                        "level": 3
+                    },
+                    {
+                        "id": 1135,
+                        "name": "三角洲蓝调",
+                        "enName": "Delta Blues",
+                        "level": 3
+                    },
+                    {
+                        "id": 9145,
+                        "name": "西海岸蓝调",
+                        "enName": "West Coast Blues",
+                        "level": 3
+                    },
+                    {
+                        "id": 10135,
+                        "name": "东海岸蓝调",
+                        "enName": "East Coast Blues",
+                        "level": 3
+                    },
+                    {
+                        "id": 8152,
+                        "name": "新奥尔良蓝调",
+                        "enName": "New Orleans Blues",
+                        "level": 3
+                    },
+                    {
+                        "id": 8153,
+                        "name": "德克萨斯蓝调",
+                        "enName": "Texas Blues",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1134,
+                "name": "乡村蓝调",
+                "enName": "Country Blues",
+                "level": 2
+            },
+            {
+                "id": 1079,
+                "name": "电子蓝调",
+                "enName": "Electric Blues",
+                "level": 2
+            },
+            {
+                "id": 1185,
+                "name": "当代蓝调",
+                "enName": "Contemporary Blues",
+                "level": 2
+            },
+            {
+                "id": 11137,
+                "name": "钢琴蓝调",
+                "enName": "Piano Blues",
+                "level": 2
+            },
+            {
+                "id": 10136,
+                "name": "城市布鲁斯",
+                "enName": "Urban blues",
+                "level": 2
+            },
+            {
+                "id": 11136,
+                "name": "跳跃蓝调",
+                "enName": "Jump Blues",
+                "level": 2
+            },
+            {
+                "id": 8154,
+                "name": "布基伍基",
+                "enName": "Boogie-Woogie",
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 1014,
+        "name": "另类/独立",
+        "enName": "Alternative/Indie",
+        "level": 1,
+        "children": [
+            {
+                "id": 1035,
+                "name": "独立流行",
+                "enName": "Indie Pop",
+                "level": 2
+            },
+            {
+                "id": 11153,
+                "name": "另类流行",
+                "enName": "Pop Alternative",
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 1029,
+        "name": "放克",
+        "enName": "Funk",
+        "level": 1,
+        "children": [
+            {
+                "id": 7099,
+                "name": "深度放克",
+                "enName": "Deep Funk",
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 1043,
+        "name": "雷鬼",
+        "enName": "Reggae",
+        "level": 1,
+        "children": [
+            {
+                "id": 1142,
+                "name": "斯卡",
+                "enName": "Ska",
+                "level": 2
+            },
+            {
+                "id": 1356,
+                "name": "舞场雷鬼",
+                "enName": "Dancehall",
+                "level": 2
+            },
+            {
+                "id": 1097,
+                "name": "根源雷鬼",
+                "enName": "Roots Reggae",
+                "level": 2
+            },
+            {
+                "id": 1101,
+                "name": "回响",
+                "enName": "Dub",
+                "level": 2
+            },
+            {
+                "id": 75082,
+                "name": "雷鬼摇滚",
+                "enName": "Reggae rock",
+                "level": 2
+            },
+            {
+                "id": 1130,
+                "name": "情人摇滚",
+                "enName": "Lovers Rock",
+                "level": 2
+            },
+            {
+                "id": 8157,
+                "name": "融合雷鬼",
+                "enName": "Reggae Fusion",
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 1071,
+        "name": "拉丁音乐",
+        "enName": "Latin",
+        "level": 1,
+        "children": [
+            {
+                "id": 11140,
+                "name": "巴西音乐",
+                "enName": "Brazilian",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 10140,
+                        "name": "葡萄牙法罗",
+                        "enName": "Forró",
+                        "level": 3
+                    },
+                    {
+                        "id": 1184,
+                        "name": "巴西全域音乐",
+                        "enName": "MPB",
+                        "level": 3
+                    },
+                    {
+                        "id": 1197,
+                        "name": "巴西乡村乐",
+                        "enName": "Sertanejo",
+                        "level": 3
+                    },
+                    {
+                        "id": 1188,
+                        "name": "桑巴",
+                        "enName": "Samba",
+                        "level": 3
+                    },
+                    {
+                        "id": 11141,
+                        "name": "巴西流行乐",
+                        "enName": "Axé",
+                        "level": 3
+                    },
+                    {
+                        "id": 1196,
+                        "name": "派对森巴",
+                        "enName": "Pagode",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 10141,
+                "name": "墨西哥地方曲目",
+                "enName": "Regional Mexican",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 8160,
+                        "name": "Banda",
+                        "enName": "Banda",
+                        "level": 3
+                    },
+                    {
+                        "id": 9152,
+                        "name": "Norteño",
+                        "enName": "Norteño",
+                        "level": 3
+                    },
+                    {
+                        "id": 8161,
+                        "name": "墨西哥街头乐队",
+                        "enName": "Mariachi",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1092,
+                "name": "拉丁热带",
+                "enName": "Latin Tropical",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1357,
+                        "name": "萨尔萨",
+                        "enName": "Salsa",
+                        "level": 3
+                    },
+                    {
+                        "id": 1187,
+                        "name": "默朗格",
+                        "enName": "Merengue",
+                        "level": 3
+                    },
+                    {
+                        "id": 8164,
+                        "name": "Bachata",
+                        "enName": "Bachata",
+                        "level": 3
+                    },
+                    {
+                        "id": 11146,
+                        "name": "Vallenato",
+                        "enName": "Vallenato",
+                        "level": 3
+                    },
+                    {
+                        "id": 10142,
+                        "name": "Cumbia",
+                        "enName": "Cumbia",
+                        "level": 3
+                    },
+                    {
+                        "id": 1155,
+                        "name": "伦巴",
+                        "enName": "Rumba",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1199,
+                "name": "拉丁都市",
+                "enName": "Latin Urban",
+                "level": 2
+            },
+            {
+                "id": 1161,
+                "name": "拉丁流行",
+                "enName": "Latin Pop",
+                "level": 2
+            },
+            {
+                "id": 1174,
+                "name": "探戈",
+                "enName": "Tango",
+                "level": 2
+            },
+            {
+                "id": 1146,
+                "name": "拉丁摇滚",
+                "enName": "Latin Rock",
+                "level": 2
+            },
+            {
+                "id": 1235,
+                "name": "拉丁饶舌",
+                "enName": "Latin Hip hop/Rap",
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 1012,
+        "name": "世界音乐",
+        "enName": "World Music",
+        "level": 1,
+        "children": [
+            {
+                "id": 1182,
+                "name": "韩国传统与特色",
+                "enName": "Korean Traditional Music",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1222,
+                        "name": "韩国演歌",
+                        "enName": "Trot",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1054,
+                "name": "日本传统与特色",
+                "enName": "Japanese Traditional Music",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1219,
+                        "name": "日本演歌",
+                        "enName": "Enka",
+                        "level": 3
+                    },
+                    {
+                        "id": 1202,
+                        "name": "歌谣曲",
+                        "enName": "Kayokyoku",
+                        "level": 3
+                    },
+                    {
+                        "id": 9222,
+                        "name": "岛呗",
+                        "enName": "Shima Uta",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1367,
+                "name": "蒙古传统与特色",
+                "enName": "Mangolian Traditions",
+                "level": 2,
+                "children": [
+                    {
+                        "id": 1237,
+                        "name": "呼麦",
+                        "enName": "Throat Singing",
+                        "level": 3
+                    }
+                ]
+            },
+            {
+                "id": 1369,
+                "name": "拉美传统与特色",
+                "enName": "Latin American Traditions",
+                "level": 2
+            },
+            {
+                "id": 1361,
+                "name": "非洲传统与特色",
+                "enName": "African Traditions",
+                "level": 2
+            },
+            {
+                "id": 1186,
+                "name": "施拉格尔",
+                "enName": "Schlager",
+                "level": 2
+            },
+            {
+                "id": 1372,
+                "name": "俄罗斯传统与特色",
+                "enName": "Russian Traditions",
+                "level": 2
+            },
+            {
+                "id": 1123,
+                "name": "弗拉门戈",
+                "enName": "Flamenco",
+                "level": 2
+            },
+            {
+                "id": 1179,
+                "name": "法朵",
+                "enName": "Fado",
+                "level": 2
+            },
+            {
+                "id": 1195,
+                "name": "墨西哥传统与特色",
+                "enName": "Latin Regional Mexican",
+                "level": 2
+            },
+            {
+                "id": 1364,
+                "name": "地中海传统与特色",
+                "enName": "Mediterranean Traditions",
+                "level": 2
+            },
+            {
+                "id": 1370,
+                "name": "凯尔特传统与特色",
+                "enName": "Celtic Tradtions",
+                "level": 2
+            },
+            {
+                "id": 1363,
+                "name": "欧洲传统与特色",
+                "enName": "European Traditions",
+                "level": 2
+            },
+            {
+                "id": 43080,
+                "name": "南美传统与特色",
+                "enName": "South American Traditions",
+                "level": 2
+            },
+            {
+                "id": 1365,
+                "name": "北美传统与特色",
+                "enName": "North American Traditions",
+                "level": 2
+            }
+        ]
+    }
+]

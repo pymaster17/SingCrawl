@@ -1,0 +1,52 @@
+melspec_config:
+  n_mels: 128
+  sample_rate: 44100
+  win_length: 1024
+  hop_length: 512
+  n_fft: 2048
+  fmin: 40
+  fmax: 16000
+  clamp: 0.00001
+  scale_factor: 4
+
+data_folder: /path/to/training/data/
+
+# ========== SCP数据文件配置 ==========
+# 至少提供一个SCP文件，支持单个文件或文件列表
+
+# Weak label数据: <audio_path>|<content>
+# - format=text: content是中文歌词，自动使用G2P转换为音素
+# - format=ph: content是音素序列（空格分隔），跳过G2P
+# 单个文件: weak_label_scp: weak_label.scp
+# 多个文件: weak_label_scp: [dataset1/weak_label.scp, dataset2/weak_label.scp]
+weak_label_scp: cloudmusic.scp
+weak_label_format: text  # "text" 或 "ph"
+
+# Full label数据: <audio_path>|<phonemes>|<ph_dur>
+# phonemes和ph_dur都是空格分隔的序列
+# 单个文件: full_label_scp: full_label.scp
+# 多个文件: 
+#   full_label_scp:
+#     - GTSinger/full_label.scp
+#     - m4singer/full_label.scp
+full_label_scp:
+  - gtsinger.scp
+  - m4singer.scp
+# ========== G2P配置 ==========
+# 仅当 weak_label_format=text 时需要
+g2p: Pypinyin
+dictionary: null
+
+# ========== 训练配置 ==========
+valid_set_size: 50
+
+data_augmentation:
+  size: 0
+  key_shift_choices: []
+
+max_length: 45  # 单位：秒
+
+# ========== 并行处理配置 ==========
+num_workers: 16  # 数据加载worker数量，设为0禁用多进程
+batch_size: 32   # 批处理大小
+

@@ -1,0 +1,21 @@
+{
+    "singer_filter": {
+        "// target_areas": "要抓取的地区列表，设为null或空数组表示不限制",
+        "target_areas": [
+            "华语"
+        ],
+        "// target_types": "要抓取的歌手类型列表，设为null或空数组表示不限制",
+        "target_types": [
+            "男歌手",
+            "女歌手"
+        ],
+        "// min_fans_count": "最小粉丝数阈值，低于此值的歌手将被过滤",
+        "min_fans_count": 1000
+    },
+    "// 并发控制": "",
+    "concurrency": {
+        "max_workers": 10,
+        "page_delay_ms": 100,
+        "singer_delay_ms": 100
+    }
+}

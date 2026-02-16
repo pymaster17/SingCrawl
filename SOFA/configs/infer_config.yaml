@@ -1,0 +1,37 @@
+# ========== 批量推理配置 ==========
+
+# 模型检查点路径
+ckpt: /export/home2/n2505683d/SOFA/ckpt/mandarin_cd+gt+m4_convnext/epoch=13-step=500000.ckpt
+
+# Binarize后的HDF5数据文件路径
+# H5PY文件包含：音频路径、Mel频谱、音素序列等预处理数据
+# 由 binarize_for_infer.py 生成
+data: data/infer_data.h5py
+
+# 推理模式: force 或 match
+# - force: 强制对齐模式，必须从第一个音素开始，到最后一个音素结束
+# - match: 匹配模式，可以从任意音素开始和结束
+mode: force
+
+# ========== 数据加载配置 ==========
+# 批处理大小（每次加载的样本数）
+batch_size: 32
+
+# 数据加载worker数量
+num_workers: 8
+
+# ========== 后处理配置 ==========
+# AP检测器类名
+# 可选: LoudnessSpectralcentroidAPDetector, NoneAPDetector
+ap_detector: LoudnessSpectralcentroidAPDetector
+# AP检测阈值设置 (仅当使用 LoudnessSpectralcentroidAPDetector 时有效)
+spectral_centroid_threshold: 60
+spl_threshold: 30
+min_ap_duration: 0.2
+
+# 输出格式（逗号分隔）
+# 可选: textgrid, json
+out_formats: textgrid, json
+
+# 是否保存置信度分数（JSONL格式）
+save_confidence: true

@@ -1,0 +1,56 @@
+{
+    "areas": [
+        {
+            "id": -1,
+            "name": "全部",
+            "enName": "All"
+        },
+        {
+            "id": 7,
+            "name": "华语",
+            "enName": "Chinese"
+        },
+        {
+            "id": 96,
+            "name": "欧美",
+            "enName": "Western"
+        },
+        {
+            "id": 8,
+            "name": "日本",
+            "enName": "Japan"
+        },
+        {
+            "id": 16,
+            "name": "韩国",
+            "enName": "Korea"
+        },
+        {
+            "id": 0,
+            "name": "其他",
+            "enName": "Others"
+        }
+    ],
+    "types": [
+        {
+            "id": -1,
+            "name": "全部",
+            "enName": "All"
+        },
+        {
+            "id": 1,
+            "name": "男歌手",
+            "enName": "Male"
+        },
+        {
+            "id": 2,
+            "name": "女歌手",
+            "enName": "Female"
+        },
+        {
+            "id": 3,
+            "name": "乐队/组合",
+            "enName": "Band/Group"
+        }
+    ]
+}

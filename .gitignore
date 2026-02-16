@@ -1,0 +1,85 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+
+# ===== Node.js =====
+node_modules/
+package-lock.json
+
+# ===== Virtual Environments =====
+.venv/
+env/
+venv/
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Model Weights & Checkpoints =====
+*.ckpt
+*.pt
+*.pth
+*.th
+*.chpt
+pretrain/
+checkpoints/
+# .gitkeep files inside pretrain/ and checkpoints/ should be force-added:
+#   git add -f **/pretrain/**/.gitkeep **/checkpoints/**/.gitkeep
+
+# ===== Data & Media =====
+*.wav
+*.mp3
+*.flac
+*.h5
+*.h5py
+*.scp
+*.jsonl
+*.mid
+*.data
+*.idx
+
+# ===== Large Data Directories =====
+data/
+input/
+results/
+samples/
+log/
+logs/
+run_log/
+lightning_logs/
+GTSinger/
+m4singer/
+
+# ===== Temp & Cache =====
+cache/
+temp/
+tmpdir/
+.cache/
+**/tmp**/
+**/test**/
+
+# ===== Sensitive Files =====
+.env
+.env.local
+cookie.txt
+
+# ===== Misc =====
+*.ipynb
+*.zip
+*.tar
+*.TextGrid
+*.csv
+*:Zone.Identifier
