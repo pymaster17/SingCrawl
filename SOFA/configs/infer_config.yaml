@@ -1,7 +1,7 @@
 # ========== 批量推理配置 ==========
 
 # 模型检查点路径
-ckpt: /export/home2/n2505683d/SOFA/ckpt/mandarin_cd+gt+m4_convnext/epoch=13-step=500000.ckpt
+ckpt: <CHECKPOINT_PATH>
 
 # Binarize后的HDF5数据文件路径
 # H5PY文件包含：音频路径、Mel频谱、音素序列等预处理数据
